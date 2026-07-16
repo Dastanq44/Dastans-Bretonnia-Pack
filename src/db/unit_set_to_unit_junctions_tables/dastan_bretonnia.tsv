@@ -1,0 +1,10 @@
+unit_caste	unit_category	unit_class	unit_record	unit_set	exclude
+#unit_set_to_unit_junctions_tables;1;db/unit_set_to_unit_junctions_tables/dastan_bretonnia					
+			dastan_brt_cav_crownseekers_ror_0	brt_all	false
+			dastan_brt_cav_crownseekers_ror_0	brt_cavalry	false
+			dastan_brt_cav_crownseekers_ror_0	brt_horse_knights	false
+			dastan_brt_cav_crownseekers_ror_0	brt_knights	false
+			dastan_brt_cav_crownseekers_ror_0	dlc07_brt_knights_questing	false
+			dastan_brt_cav_crownseekers_ror_0	dlc07_brt_quest_vow	false
+			dastan_brt_cav_crownseekers_ror_0	wh2_main_ror_units_all	false
+

@@ -1,0 +1,6 @@
+attribute	attribute_group
+#unit_attributes_to_groups_junctions_tables;2;db/unit_attributes_to_groups_junctions_tables/dastan_bretonnia	
+hide_forest	dastan_brt_crownseekers_attributes
+immune_to_psychology	dastan_brt_crownseekers_attributes
+knight	dastan_brt_crownseekers_attributes
+strider	dastan_brt_crownseekers_attributes

@@ -1,0 +1,4 @@
+key	animation	entity	audio_armour_type	variant	voiceover
+#mounts_tables;10;db/mounts_tables/dastan_bretonnia					
+dastan_brt_mnt_crownseekers	hr1_warhorse	wh_main_brt_mnt_cavalry_knights_blood	plate	wh_pro04_brt_questing_knight_warhorse_faction_colours	wh_main_vo_culture_Horse
+

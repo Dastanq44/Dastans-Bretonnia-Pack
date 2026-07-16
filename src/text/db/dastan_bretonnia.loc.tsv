@@ -1,0 +1,7 @@
+key	text	tooltip
+#Loc;1;text/db/dastan_bretonnia.loc		
+land_units_onscreen_name_dastan_brt_cav_crownseekers_ror_0	The Crownseekers of d’Artaud (Questing Knights)	false
+unit_description_short_texts_text_dastan_brt_unit_short_text_crownseekers	Relentless seekers of lost crowns and cursed relics, these veteran knights endure sorcery, ruin and death rather than abandon their sacred quest.	false
+unit_description_historical_texts_text_dastan_brt_unit_long_text_crownseekers	Led by the legacy of Phillipe d’Artaud, the Crownseekers scour forgotten battlefields and haunted ruins for relics of Bretonnia’s ancient kings. Years spent confronting sorcerers, spirits and other guardians of the past have hardened them against both magic and fear. Armed with blessed greatswords, they advance through the harshest terrain with grim determination, for no sacrifice is too great while the object of their quest remains beyond their grasp.	false
+unit_abilities_onscreen_name_dastan_brt_unit_passive_the_quest_unbroken	The Quest Unbroken	false
+unit_abilities_tooltip_text_dastan_brt_unit_passive_the_quest_unbroken	When this unit falls below 50% health, its sacred purpose hardens into grim resolve: +8 Leadership, +8 Melee Defence and +10% Weapon Strength.	false

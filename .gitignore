@@ -1,0 +1,5 @@
+tmp/
+*.bak
+*.autosave.pack
+build/*/
+build/*.png

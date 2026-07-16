@@ -1,0 +1,7 @@
+phase	stat	value	how
+#special_ability_phase_stat_effects_tables;3;db/special_ability_phase_stat_effects_tables/dastan_bretonnia			
+dastan_brt_unit_passive_the_quest_unbroken	stat_morale	8.0000	add
+dastan_brt_unit_passive_the_quest_unbroken	stat_melee_defence	8.0000	add
+dastan_brt_unit_passive_the_quest_unbroken	stat_melee_damage_base	1.1000	mult
+dastan_brt_unit_passive_the_quest_unbroken	stat_melee_damage_ap	1.1000	mult
+
