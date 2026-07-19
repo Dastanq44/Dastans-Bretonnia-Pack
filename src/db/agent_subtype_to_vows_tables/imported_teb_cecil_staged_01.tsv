@@ -1,0 +1,5 @@
+﻿agent_subtype	vow
+#agent_subtype_to_vows_tables;0;db/agent_subtype_to_vows_tables/imported_teb_cecil_staged_01
+wh_main_brt_cha_de_raker_0	grail_vow_agent
+wh_main_brt_cha_de_raker_0	knights_vow_agent
+wh_main_brt_cha_de_raker_0	questing_vow_agent

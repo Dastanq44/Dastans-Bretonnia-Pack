@@ -1,0 +1,9 @@
+﻿key	image	max_displays	weighting	first_shown_weighting	category
+#loading_screen_quotes_tables;5;db/loading_screen_quotes_tables/imported_holy_orders_staged_01
+wh_main_brt_cav_knights_hospital_0	ui/units/infopics/wh_main_brt_cav_knights_hospital_0.png	-1	1	3	unit
+wh_main_brt_cav_knights_ibelin_ror_0	ui/units/infopics/wh_main_brt_cav_knights_ibelin_ror_0.png	-1	1	3	unit
+wh_main_brt_cav_knights_lazarite_0	ui/units/infopics/wh_main_brt_cav_knights_lazarite_0.png	-1	1	3	unit
+wh_main_brt_cav_knights_outremer_0	ui/units/infopics/wh_main_brt_cav_knights_outremer_0.png	-1	1	3	unit
+wh_main_brt_cav_knights_sepulchre_0	ui/units/infopics/wh_main_brt_cav_knights_sepulchre_0.png	-1	1	3	unit
+wh_main_brt_cav_knights_temple_0	ui/units/infopics/wh_main_brt_cav_knights_temple_0.png	-1	1	3	unit
+wh_main_brt_cav_poulain_knights_0	ui/units/infopics/wh_main_brt_cav_poulain_knights_0.png	-1	1	3	unit

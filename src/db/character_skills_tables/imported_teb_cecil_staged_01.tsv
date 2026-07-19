@@ -1,0 +1,44 @@
+﻿key	image_path	localised_description	localised_name	unlocked_at_rank	is_background_skill	is_female_only_background_skill	is_male_only_background_skill	background_weighting	influence_cost
+#character_skills_tables;5;db/character_skills_tables/imported_teb_cecil_staged_01
+teb_dedicated_fury	teb_dedicated_fury.png	frenzy and/or guardian?	Fury slew and slew and slew, until eventually, once all her enemies were gone, she collapsed, weeping.	9	false	false	false	0.0000	0
+teb_dedicated_morr	teb_dedicated_morr.png	???		9	false	false	false	0.0000	0
+teb_dedicated_myrmidia	teb_dedicated_myrmidia.png	mov after battle if lord		9	false	false	false	0.0000	0
+teb_dedicated_nahmud	teb_dedicated_nahmud.png	stalk stance??? if lord, ambush buffs? faster xp?	nahmud dark maiden	9	false	false	false	0.0000	0
+teb_dedicated_ranald	teb_dedicated_ranald.png	a debuff+crooked dice ability		9	false	false	false	0.0000	0
+teb_dedicated_required_dumbdumbdummy	wh2_dlc10_guardian.png			0	false	false	false	0.0000	0
+teb_dedicated_shallya	teb_dedicated_shallya.png	replenishment & co		9	false	false	false	0.0000	0
+teb_dedicated_solkan	teb_dedicated_solkan.png	agent stuff, tools of judgment passive	nahmud dark maiden	9	false	false	false	0.0000	0
+teb_dedicated_verena	teb_dedicated_verena.png	xp?		9	false	false	false	0.0000	0
+teb_duellist_hero_actions			Actions [HIDDEN]	0	false	false	false	0.0000	0
+teb_duellist_hero_bodyguard	wh2_dlc10_guardian.png	ability		9	false	false	false	0.0000	0
+teb_duellist_hero_casanova_disarm	character_attack.png	ability		0	false	false	false	0.0000	0
+teb_duellist_hero_duel	character_attack.png		Actions [HIDDEN]	0	false	false	false	0.0000	0
+teb_duellist_hero_duellists	character_general_ability.png			14	false	false	false	0.0000	0
+teb_duellist_hero_dummy			dum dum dum dum	0	false	false	false	0.0000	0
+teb_duellist_hero_encarmine	mount_barded_warhorse.png	sad	Warhorse	3	false	false	false	0.0000	0
+teb_duellist_hero_epicwin	character_general_ability.png			7	false	false	false	0.0000	0
+teb_duellist_hero_estevan_parry	character_defence.png			0	false	false	false	0.0000	0
+teb_duellist_hero_figuera_chargedef	character_ward_save.png	sad		9	false	false	false	0.0000	0
+teb_duellist_hero_horse	mount_warhorse.png	sad	Warhorse	3	false	false	false	0.0000	0
+teb_duellist_hero_innate_casanova	trait_personality.png			0	true	false	false	5.0000	0
+teb_duellist_hero_innate_estevan	trait_personality.png			0	true	false	false	5.0000	0
+teb_duellist_hero_innate_figuera	trait_personality.png			0	true	false	false	5.0000	0
+teb_duellist_hero_montante	character_attack.png			16	false	false	false	0.0000	0
+teb_duellist_hero_ranged_ammo	character_ranged_damage.png			0	false	false	false	0.0000	0
+teb_duellist_hero_ranged_caracole	character_charge.png			0	false	false	false	0.0000	0
+teb_duellist_hero_ranged_dmg	character_ranged_damage.png			0	false	false	false	0.0000	0
+teb_duellist_hero_words_critica	character_morale.png	discourage?		0	false	false	false	0.0000	0
+teb_duellist_hero_words_floreo	character_general_ability.png	aura morale		0	false	false	false	0.0000	0
+teb_duellist_hero_words_intro	character_morale.png	LD		0	false	false	false	0.0000	0
+teb_duellist_hero_words_metodo	character_attack.png	fatigue		0	false	false	false	0.0000	0
+teb_lord_unique_ward	character_ward_save.png	cnsidnvdnv	SigmarвЂ™s Ward	7	false	false	false	0.0000	0
+wh_main_innate_brt_de_raker	trait_bretonnia.png			0	true	false	false	5.0000	0
+wh_main_skill_brt_de_raker_item_token_damsel	item_enchanted_item.png			9	false	false	false	0.0000	0
+wh_main_skill_brt_de_raker_mount_barded_warhorse	mount_barded_warhorse.png			9	false	false	false	0.0000	0
+wh_main_skill_brt_de_raker_mount_dismounted	item_weapon.png			5	false	false	false	0.0000	0
+wh_main_skill_brt_de_raker_mount_pegasus	mount_pegasus.png			7	false	false	false	0.0000	0
+wh_main_skill_brt_de_raker_special_holy_fury	character_damage.png			7	false	false	false	0.0000	0
+wh_main_skill_brt_de_raker_special_infamous	character_disaster.png			4	false	false	false	0.0000	0
+wh_main_skill_brt_de_raker_special_lady_champion	character_charge.png			15	false	false	false	0.0000	0
+wh_main_skill_brt_de_raker_unique_bane_tileans	character_attack.png			7	false	false	false	0.0000	0
+wh_main_skill_brt_de_raker_unique_righteous_slaughter	wh_main_unit_passive_frenzy.png			9	false	false	false	0.0000	0

@@ -1,0 +1,4 @@
+﻿key	precursor	default_projectile	audio_type	use_secondary_ammo_pool
+#missile_weapons_tables;11;db/missile_weapons_tables/imported_teb_cecil_staged_01
+teb_crossbow_birdmen	false	teb_crossbow_birdmen	crossbow	false
+teb_duellist_hero	false	teb_duellist_hero	pistol_LH	false

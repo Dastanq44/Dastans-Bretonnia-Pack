@@ -1,0 +1,4 @@
+key	animation	entity	audio_armour_type	variant	voiceover
+#mounts_tables;10;db/mounts_tables/imported_extra_rors_01
+mrd_brt_mnt_pegasus_ror	hr1_pegasus	wh_main_flying_pegasus_blood	leather	mrd_brt_pegasus	wh_main_vo_culture_Pegasus
+mrd_brt_mnt_royal_pegasus_ror	hr1_pegasus	wh_main_flying_pegasus_hero_blood	leather	mrd_brt_royal_pegasus	wh_main_vo_culture_Pegasus

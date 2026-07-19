@@ -1,0 +1,73 @@
+<VARIANT_MESH>
+<SLOT name="temple skins" >
+
+
+<VARIANT_MESH>  1a==
+
+	<SLOT name="head" >
+		<VARIANT_MESH_REFERENCE definition="VariantMeshes/VariantMeshDefinitions/brt_holy_knights_helmet_set1.VariantMeshDefinition" />
+	</SLOT>
+	<SLOT name="body" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_temple\torso\brt_knights_temple_body_01.wsmodel" >
+			<META_DATA>audio_entity_type:wh_human_male_bret_french</META_DATA>			<META_DATA>audio_armour_type:plate</META_DATA></VARIANT_MESH>
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_temple\torso\brt_knights_temple_body_02.wsmodel" >
+			<META_DATA>audio_entity_type:wh_human_male_bret_french</META_DATA>			<META_DATA>audio_armour_type:plate</META_DATA></VARIANT_MESH>
+	</SLOT>
+	<SLOT name="cape" probability ="0.5"  >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_temple\cape\brt_knights_temple_cape_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_temple\cape\brt_knights_temple_cape_02.wsmodel" />
+	</SLOT>
+	<SLOT name="legs" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_temple\legs\brt_knights_temple_legs_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_temple\legs\brt_knights_temple_legs_02.wsmodel" />
+	</SLOT>
+
+</VARIANT_MESH>
+
+<VARIANT_MESH>  	1b==
+
+	<SLOT name="head" >
+		<VARIANT_MESH_REFERENCE definition="VariantMeshes/VariantMeshDefinitions/brt_holy_knights_helmet_set1.VariantMeshDefinition" />
+	</SLOT>
+	<SLOT name="body" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_temple\torso\brt_knights_temple_body_03.wsmodel" >
+			<META_DATA>audio_entity_type:wh_human_male_bret_french</META_DATA>			<META_DATA>audio_armour_type:plate</META_DATA></VARIANT_MESH>
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_temple\torso\brt_knights_temple_body_04.wsmodel" >
+			<META_DATA>audio_entity_type:wh_human_male_bret_french</META_DATA>			<META_DATA>audio_armour_type:plate</META_DATA></VARIANT_MESH>
+	</SLOT>
+	<SLOT name="cape" probability ="0.5"  >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_temple\cape\brt_knights_temple_cape_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_temple\cape\brt_knights_temple_cape_02.wsmodel" />
+	</SLOT>
+	<SLOT name="legs" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_temple\legs\brt_knights_temple_legs_03.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_temple\legs\brt_knights_temple_legs_04.wsmodel" />
+	</SLOT>
+
+</VARIANT_MESH>
+
+<VARIANT_MESH>  1c==
+
+	<SLOT name="head" >
+		<VARIANT_MESH_REFERENCE definition="VariantMeshes/VariantMeshDefinitions/brt_holy_knights_helmet_set1.VariantMeshDefinition" />
+	</SLOT>
+	<SLOT name="body" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_temple\torso\brt_knights_temple_body_05.wsmodel" >
+			<META_DATA>audio_entity_type:wh_human_male_bret_french</META_DATA>			<META_DATA>audio_armour_type:plate</META_DATA></VARIANT_MESH>
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_temple\torso\brt_knights_temple_body_06.wsmodel" >
+			<META_DATA>audio_entity_type:wh_human_male_bret_french</META_DATA>			<META_DATA>audio_armour_type:plate</META_DATA></VARIANT_MESH>
+	</SLOT>
+	<SLOT name="cape" probability ="0.5"  >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_temple\cape\brt_knights_temple_cape_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_temple\cape\brt_knights_temple_cape_02.wsmodel" />
+	</SLOT>
+	<SLOT name="legs" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_temple\legs\brt_knights_temple_legs_05.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_temple\legs\brt_knights_temple_legs_06.wsmodel" />
+	</SLOT>
+
+</VARIANT_MESH>
+
+</SLOT>
+
+</VARIANT_MESH>

@@ -1,0 +1,16 @@
+﻿effect	icon	priority	icon_negative	category	is_positive_value_good
+#effects_tables;0;db/effects_tables/imported_teb_cecil_staged_01
+enable_charge_defence_clean	charge_reflector.png	600	charge_reflector.png	battle	true
+teb_crooked_dice	spell_ability.png	600	spell_ability.png	battle	true
+teb_diplomacy_tilea	diplomacy.png	2	diplomacy.png	campaign	true
+teb_duellist_hero_disarm	general_ability.png	705	general_ability.png	battle	true
+teb_duellist_hero_duel	general_ability.png	705	general_ability.png	battle	true
+teb_duellist_hero_epicwin	general_ability.png	705	general_ability.png	battle	true
+teb_feint_riposte	general_ability.png	705	general_ability.png	battle	true
+teb_feint_riposte_cd	magic_cooldown.png	60	magic_cooldown.png	battle	false
+teb_feint_riposte_duellists_montante	general_ability.png	705	general_ability.png	battle	true
+teb_montante_passive	general_ability.png	705	general_ability.png	battle	true
+teb_roc_broswords	variable_upkeep.png	65	DUMMY	campaign	true
+teb_roc_gunn	variable_upkeep.png	65	DUMMY	campaign	true
+teb_roc_gwatch	variable_upkeep.png	65	DUMMY	campaign	true
+teb_roc_kotss	variable_upkeep.png	65	DUMMY	campaign	true

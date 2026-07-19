@@ -1,0 +1,4 @@
+﻿key	agent_key	for_army	faction_key	for_navy	campaign_key	subculture	agent_subtype_key
+#character_skill_node_sets_tables;0;db/character_skill_node_sets_tables/imported_teb_cecil_staged_01
+teb_duellist_hero	spy	false		false			teb_duellist_hero
+wh_main_skill_node_set_brt_de_raker	champion	false		false			wh_main_brt_cha_de_raker_0

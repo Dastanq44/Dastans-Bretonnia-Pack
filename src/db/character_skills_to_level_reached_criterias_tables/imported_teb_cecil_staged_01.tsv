@@ -1,0 +1,6 @@
+﻿character_skill	character_level	upgrade_to_skill_level
+#character_skills_to_level_reached_criterias_tables;0;db/character_skills_to_level_reached_criterias_tables/imported_teb_cecil_staged_01
+teb_duellist_hero_encarmine	15	1
+teb_duellist_hero_horse	5	1
+wh_main_skill_brt_de_raker_item_token_damsel	6	1
+wh_main_skill_brt_de_raker_mount_pegasus	7	1

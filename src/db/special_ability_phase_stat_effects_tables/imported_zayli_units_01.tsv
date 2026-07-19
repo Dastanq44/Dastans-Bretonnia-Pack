@@ -1,0 +1,5 @@
+phase	stat	value	how
+#special_ability_phase_stat_effects_tables;3;db/special_ability_phase_stat_effects_tables/imported_zayli_units_01
+zayli_brt_unit_ability_glorious_end	stat_melee_attack	5.0000	add
+zayli_brt_unit_ability_glorious_end	stat_melee_damage_base	1.2000	mult
+zayli_brt_unit_ability_glorious_end	stat_melee_damage_ap	1.2000	mult

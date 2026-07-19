@@ -1,0 +1,4 @@
+key	state	sort_order	icon_path
+#ui_unit_bullet_point_enums_tables;4;db/ui_unit_bullet_point_enums_tables/imported_extra_rors_01
+mrd_brt_hates_undead	positive	300	
+mrd_brt_hot_temper	negative	1050	

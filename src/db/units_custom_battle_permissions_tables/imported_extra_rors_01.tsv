@@ -1,0 +1,10 @@
+faction	general_unit	unit	siege_unit_attacker	siege_unit_defender	general_portrait	general_uniform	set_piece_character	campaign_exclusive	armory_item_set	supports_upgrades
+#units_custom_battle_permissions_tables;11;db/units_custom_battle_permissions_tables/imported_extra_rors_01
+wh_main_brt_bretonnia	false	mrd_brt_cav_grail_guardians_ror	true	true				false		false
+wh_main_brt_bretonnia	false	mrd_brt_cav_royal_pegasus_knights_ror	true	true				false		false
+wh_main_brt_bretonnia	false	mrd_brt_cav_grail_knights_1_ror	true	true				false		false
+wh_main_brt_bretonnia	false	mrd_brt_cav_pegasus_knights_1_ror	true	true				false		true
+wh_main_brt_bretonnia	false	mrd_brt_cav_grail_knights_2_ror	true	true				false		false
+wh_main_brt_bretonnia	false	mrd_brt_bloodwind_hippogryph_ror	true	true				false		false
+wh_main_brt_bretonnia	false	mrd_brt_morningstar_knights_ror	true	true				false		true
+wh_main_brt_bretonnia	false	alexx_brt_cav_knights_errant_ror	true	true				false		false

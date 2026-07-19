@@ -1,4 +1,7 @@
 unit	faction_override	character_level
 #campaign_mercenary_unit_character_level_restrictions_tables;1;db/campaign_mercenary_unit_character_level_restrictions_tables/dastan_bretonnia		
 dastan_brt_cav_crownseekers_ror_0		30
-
+wh_pro04_brt_cav_questing_knights_ror_0		27
+wh_pro04_brt_cav_knights_of_the_realm_ror_0		23
+wh_pro04_brt_cav_knights_errant_ror_0		19
+dastan_brt_cav_chevaliers_damoiselle_ror_0		13

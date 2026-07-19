@@ -1,0 +1,35 @@
+﻿key	faction	soldier_type	unit_variant	subculture	primary_colour_hex	secondary_colour_hex	tertiary_colour_hex
+#unit_variants_colours_tables;3;db/unit_variants_colours_tables/imported_teb_cecil_staged_01
+19072403		soldier	wh_main_brt_cha_de_raker_0	wh_main_sc_brt_bretonnia	404F7F	F7D009	404F7F
+19172403		soldier	wh_main_brt_cha_de_raker_0	mixer_teb_southern_realms	404F7F	F7D009	404F7F
+3011990		soldier	teb_encarmine		CC0A0A	059905	FAFAFA
+3011991		soldier	teb_encarmine		059905	CC0A0A	FAFAFA
+3011992		soldier	teb_encarmine		059905	FAFAFA	FAFAFA
+3011995		soldier	teb_freelance_knights		891012	262B88	FAFAFA
+3011996		soldier	teb_freelance_knights		1D4088	F3F3F3	FAFAFA
+3011997		soldier	teb_freelance_knights		EEC953	131313	FAFAFA
+3011998		soldier	teb_freelance_knights		23235F	D6AB4D	FAFAFA
+3011999		soldier	teb_freelance_knights		221D17	911412	FAFAFA
+3012000		soldier	teb_freelance_knights		242984	910F0F	FAFAFA
+3012001		soldier	teb_freelance_knights		FAFAFA	2A65CD	FAFAFA
+3012002		soldier	teb_freelance_knights		1E1E1E	F1F1F1	FAFAFA
+3012003		soldier	teb_freelance_knights		F5ECEC	8B0B0B	FAFAFA
+3012004		soldier	teb_freelance_knights		B41919	190E0E	FAFAFA
+3012005		soldier	teb_freelance_knights		251212	D6B240	FAFAFA
+3012006		soldier	teb_freelance_knights		841010	252A87	FAFAFA
+3012007		soldier	teb_freelance_knights		F1EFEF	DC7E4B	FAFAFA
+3012008		soldier	teb_freelance_knights		F4C12D	8E1A16	FAFAFA
+3012009		soldier	teb_freelance_knights		860E0C	F6EEEE	FAFAFA
+3012010		soldier	teb_freelance_knights		EFEFEF	242424	FAFAFA
+3012031		soldier	teb_origo		640202	960505	FAFAFA
+3012060		soldier	teb_venators		18640D	020202	FAFAFA
+3012063		soldier	teb_vespero		020202	460023	FAFAFA
+3012075		soldier	teb_roc_broswords		0A0AC8	0A0AA0	FAFAFA
+3012076		soldier	teb_roc_gwatch		640064	460064	FAFAFA
+3012077		soldier	teb_roc_gwatch		640032	F0FAF0	FAFAFA
+3012078		soldier	teb_roc_gwatch		460064	640064	FAFAFA
+3012079		soldier	teb_roc_gwatch		E6F0E6	F0BA1B	FAFAFA
+3012080		soldier	teb_roc_gwatch		DCC519	E6F0E6	FAFAFA
+3012081		soldier	teb_roc_gwatch		640064	FAC425	FAFAFA
+3012084		soldier	teb_roc_gunn		960000	AA1414	FAFAFA
+3012092		soldier	teb_duellist_hero_encarmine		CC0A0A	059905	FAFAFA

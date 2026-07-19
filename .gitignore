@@ -3,3 +3,7 @@ tmp/
 *.autosave.pack
 build/*/
 build/*.png
+build/*_candidate.pack
+build/*_pack_list.txt
+build/*_manifest.txt
+extra_packs/

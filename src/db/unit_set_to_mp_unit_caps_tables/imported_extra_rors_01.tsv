@@ -1,0 +1,10 @@
+unit_set	subculture	cap
+#unit_set_to_mp_unit_caps_tables;1;db/unit_set_to_mp_unit_caps_tables/imported_extra_rors_01
+mp_cap_mrd_brt_cav_grail_guardians_ror		1
+mp_cap_mrd_brt_cav_grail_knights_1_ror		1
+mp_cap_mrd_brt_cav_pegasus_knights_1_ror		1
+mp_cap_mrd_brt_cav_royal_pegasus_knights_ror		1
+mp_cap_mrd_brt_cav_grail_knights_2_ror		1
+mp_cap_mrd_brt_bloodwind_hippogryph_ror		1
+mp_cap_mrd_brt_morningstar_knights_ror		1
+mp_cap_unit_alexx_brt_cav_knights_errant_ror		1

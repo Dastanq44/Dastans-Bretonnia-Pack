@@ -1,0 +1,55 @@
+key	text	tooltip
+#Loc;1;text/db/imported_extra_rors.loc
+land_units_concealed_name_mrd_brt_cav_grail_guardians_ror		false
+land_units_concealed_name_mrd_brt_cav_royal_pegasus_knights_ror		false
+land_units_concealed_name_mrd_brt_cav_grail_knights_1_ror		false
+land_units_concealed_name_mrd_brt_cav_grail_knights_2_ror		false
+land_units_concealed_name_mrd_brt_cav_pegasus_knights_1_ror		false
+land_units_onscreen_name_mrd_brt_cav_grail_guardians_ror	The Seven of Salles (Grail Guardians)	false
+land_units_onscreen_name_mrd_brt_cav_grail_knights_1_ror	Vanquishers of the Black Grail (Grail Knights)	false
+land_units_onscreen_name_mrd_brt_cav_grail_knights_2_ror	Wardens of the Shroud (Grail Knights)	false
+land_units_onscreen_name_mrd_brt_cav_royal_pegasus_knights_ror	The Skyhost (Royal Pegasus Knights)	false
+land_units_onscreen_name_mrd_brt_cav_pegasus_knights_1_ror	Fastric's Skylance (Pegasus Knights)	false
+land_units_concealed_name_mrd_brt_bloodwind_hippogryph_ror		false
+land_units_onscreen_name_mrd_brt_bloodwind_hippogryph_ror	Bloodwind's Dissectors (Royal Hippogryph Knights)	false
+land_units_onscreen_name_mrd_brt_morningstar_knights_ror	Guillaume's Castellans (Knights of the Realm - Morning Stars)	false
+land_units_concealed_name_mrd_brt_morningstar_knights_ror		false
+special_ability_phases_onscreen_name_mrd_brt_ror_unit_contact_bleeding_prey	[[col:red]][[img:ui/battle ui/ability_icons/mrd_brt_ror_unit_contact_bleeding_prey.png]][[/img]]Bleeding Wounds![[/col]]	false
+special_ability_phases_onscreen_name_mrd_brt_unit_ability_uncontrollable_temper_allies	[[col:red]][[img:ui/battle ui/ability_icons/mrd_brt_unit_ability_uncontrollable_temper_allies.png]][[/img]]Terrified by Guillaume![[/col]]	false
+ui_unit_bullet_point_enums_onscreen_name_mrd_brt_hates_undead	Anti-Undead	false
+ui_unit_bullet_point_enums_tooltip_mrd_brt_hates_undead	This unit has an advantage against Undead enemies.	false
+ui_unit_bullet_point_enums_onscreen_name_mrd_brt_hot_temper	Uncontrollable Temper	false
+ui_unit_bullet_point_enums_tooltip_mrd_brt_hot_temper	This unit can go into a rampage, frightening both friends and foes around them.	false
+unit_abilities_additional_ui_effects_localised_text_mrd_brt_ror_unit_passive_bloodwind_rampage_activation	Activates when an enemy unit routs within 30 metres.	false
+unit_abilities_onscreen_name_mrd_brt_ror_unit_abilities_banner_of_shielding	Banner of Shielding	false
+unit_abilities_tooltip_text_mrd_brt_ror_unit_abilities_banner_of_shielding	The baron's companion knights ride into battle under the protection of his magical banner, bearing the symbol of the bull, carried by none other than Jacomettá, his wife, the only woman known to have supped from the Holy Grail.	false
+unit_abilities_onscreen_name_mrd_brt_ror_unit_passive_ghoulslayers	Ghoulslayers	true
+unit_abilities_tooltip_text_mrd_brt_ror_unit_passive_ghoulslayers	Fastric's unparalleled hatred of the undead, especially of ghouls, is well known. His Unliving foes are highly unlikely to escape his wrath.	true
+unit_abilities_onscreen_name_mrd_brt_ror_unit_passive_parravons_pride	Sky-Jousters of Parravon	true
+unit_abilities_tooltip_text_mrd_brt_ror_unit_passive_parravons_pride	To be the best sky-rider in Parravon is to be the best in Bretonnia, to be the best in Bretonnia is to be the best in the World.	true
+unit_abilities_onscreen_name_mrd_brt_ror_unit_active_tournament_celestial	Champions of the Tournament Celestial	false
+unit_abilities_tooltip_text_mrd_brt_ror_unit_active_tournament_celestial	Many a rider in the mighty Skyhost has been promoted to this finest of regiments from the victors of the famous Tournament Celestial of Couronne. They ride tall in the saddles of their winged horses, fearlessly plunging towards the storm of battle.	false
+unit_abilities_onscreen_name_mrd_brt_unit_ability_uncontrollable_temper	Uncontrollable Temper	false
+unit_abilities_tooltip_text_mrd_brt_unit_ability_uncontrollable_temper	When Guillaume loses his famously short temper, he is a sight terrible to behold for friend and foe alike.	false
+unit_abilities_onscreen_name_mrd_brt_ror_unit_passive_smell_of_blood	Incensed by Blood	false
+unit_abilities_tooltip_text_mrd_brt_ror_unit_passive_smell_of_blood	As the scent of blood grows stronger and stronger, Bloodwind's aggression and ferociousness grows with it.	false
+unit_abilities_onscreen_name_mrd_brt_ror_unit_passive_bloodwind_rampage	Hunter of Criminals	false
+unit_abilities_tooltip_text_mrd_brt_ror_unit_passive_bloodwind_rampage	Sir Florian has allowed Bloodwind to hunt one too many criminals. If enemies scatted and flee in front of him, the ferocious beast is bount to see them as prey.	false
+unit_description_short_texts_text_wh_dlc07_unit_short_text_brt_grail_guardians_mrd_ror	This band of Grail Knights all sipped from the sacred chalice that same day after slaying the Dragon Hallerung in the Fields of Salles. Thus their fates were bound together.	false
+unit_description_short_texts_text_wh_main_unit_short_text_brt_grail_knights_mrd_2_ror	Led by the mighty Grail Knight Janduiá de Turín, these pious champions are the keepers of the famous Grail Chapel where the Holy Shroud of Gilles le Breton is kept safe.	false
+unit_description_short_texts_text_wh_main_unit_short_text_brt_grail_knights_mrd_1_ror	These are the most elite troops who, under the command of the legendary Grail Knight Tristan de la Tour, destroyed the Black Grail Knights.	false
+unit_description_short_texts_text_wh_main_unit_short_text_brt_pegasus_knights_mrd_1_ror	Fighting under the command of the renowned Bretonnian hero Fastric Ghoulslayer, these Pegasus Knights are known for their fanatical hatred of the Undead.	false
+unit_description_short_texts_text_wh_dlc07_brt_cav_royal_pegasus_knights_mrd_ror	When finest sky-jousts of the land ride to war, they fill the sky with the majesty of their approach, then bring doom for all who trespass on Bretonnian soil, ending their sagas on the tip of a lance.	false
+unit_description_short_texts_text_wh_main_unit_short_text_brt_bloodwind_ror	Sir Florian Lamartine and his ferocious hippogryph Bloodwind lead the charge, ravaging and mutilating the Lady's foes with a vicious thirst for blood rarely witnessed in the fair land of Bretonnia.	false
+unit_description_short_texts_text_unit_short_text_mrd_brt_morningstar_knights_ror	Guillaume de Grenouille, the brutal Castellan of Quenelles, is notorious for his uncontrollable temper. In battle his men wield morning stars to devastating effect.	false
+unit_set_to_mp_unit_caps_localised_name_mp_cap_mrd_brt_cav_grail_guardians_ror	The Seven of Salles	true
+unit_set_to_mp_unit_caps_localised_name_mp_cap_mrd_brt_cav_royal_pegasus_knights_ror	Skylance	true
+unit_set_to_mp_unit_caps_localised_name_mp_cap_mrd_brt_cav_grail_knights_1_ror	Vanquishers of the Black Grail	true
+unit_set_to_mp_unit_caps_localised_name_mp_cap_mrd_brt_cav_grail_knights_2_ror	Wardens of the Shroud	true
+unit_set_to_mp_unit_caps_localised_name_mp_cap_mrd_brt_cav_pegasus_knights_1_ror	Fastric's Skylance	true
+unit_set_to_mp_unit_caps_localised_name_mp_cap_mrd_brt_bloodwind_hippogryph_ror	Bloodwind's Dissectors	true
+unit_set_to_mp_unit_caps_localised_name_mp_cap_mrd_brt_morningstar_knights_ror	Guillaume's Castellans	true
+land_units_onscreen_name_alexx_brt_cav_knights_errant_ror	Guardians of Arden Forest (Knights Errant)	true
+land_units_concealed_name_alexx_brt_cav_knights_errant_ror		false
+alexx_brt_cav_knights_errant_ror	The most junior of Knights, they fight determinedly to make a name for themselves.	false
+unit_set_to_mp_unit_caps_localised_name_mp_cap_unit_alexx_brt_cav_knights_errant_ror	Guardians of Arden Forest	false

@@ -1,0 +1,10 @@
+key	use_unit_exp_level_range	min_unit_exp_level_inclusive	max_unit_exp_level_inclusive	special_category
+#unit_sets_tables;2;db/unit_sets_tables/imported_extra_rors_01
+mp_cap_mrd_brt_cav_grail_guardians_ror	false	-1	-1	
+mp_cap_mrd_brt_cav_grail_knights_1_ror	false	-1	-1	
+mp_cap_mrd_brt_cav_grail_knights_2_ror	false	-1	-1	
+mp_cap_mrd_brt_cav_pegasus_knights_1_ror	false	-1	-1	
+mp_cap_mrd_brt_cav_royal_pegasus_knights_ror	false	-1	-1	
+mp_cap_mrd_brt_bloodwind_hippogryph_ror	false	-1	-1	
+mp_cap_mrd_brt_morningstar_knights_ror	false	-1	-1	
+mp_cap_unit_alexx_brt_cav_knights_errant_ror	false	-1	-1	

@@ -1,0 +1,253 @@
+﻿key	text	tooltip
+#Loc;1;text/db/imported_teb_cecil_staged.loc
+agent_subtypes_onscreen_name_override_teb_duellist_hero	Master Duellist	true
+agent_subtypes_description_text_override_teb_duellist_hero	Duellists, also known as Diestros in Estalia, are agents, swashbucklers and rascals who'd produce their rapiers at the drop of a penny. Among the best of them, swordsmanship is as legendary as their boasts!	true
+agent_subtype_subculture_overrides_onscreen_name_teb_duellist_heromixer_teb_southern_realmsspy	Master Duellist	true
+agent_subtype_subculture_overrides_description_teb_duellist_heromixer_teb_southern_realmsspy	Duellists and Dietros will fight anybody for the right price, favour or well, any reason they may think of.\\nBuy a contract in the Plutocracy panel to improve Master Duellist recruitment.	true
+ancillaries_onscreen_name_teb_duellist_hero_horse	Warhorse & Brace of Pistols	true
+ancillaries_colour_text_teb_duellist_hero_horse	Duellists are usually more comfortable fighting on solid ground rather than on a snorting beast, but they are also adaptable people at heart.	true
+ancillaries_onscreen_name_teb_duellist_hero_bhorse	Barded Warhorse & Brace of Pistols	true
+ancillaries_colour_text_teb_duellist_hero_bhorse	Duellists are usually more comfortable fighting on solid ground rather than on a snorting beast, but they are also adaptable people at heart.	true
+ancillaries_onscreen_name_teb_duellist_hero_encarmine	Barded Warhorse & Lots of Red Paint	true
+ancillaries_colour_text_teb_duellist_hero_encarmine	The customary uniform of the Knights Encarmine involves full plate, two swords, red paint and an unhealthy quantity of sass.	true
+building_culture_variants_name_teb_smith_1	Smithies	true
+building_short_description_texts_short_description_teb_smith_1	Any small town may have a local farrier, but good weapon and armoursmiths tend to get reasonably wealthy where mercenaries come to buy and repair their gear.	true
+character_skills_localised_description_teb_lord_unique_ward	The Goddess of Battle protects Her own.	true
+character_skills_localised_name_teb_lord_unique_ward	Myrmidia's Ward	false
+character_skills_localised_name_teb_dedicated_myrmidia	Dedicated to Holy Myrmidia	false
+character_skills_localised_description_teb_dedicated_myrmidia	By a combination of inclination, faith and training, this character is aligned with the cults of the goddess Myrmidia, if not a member outright. Myrmidia is an ascended mortal and the chief deity in the south, and the vast influence of her cults teach tactical acumen, mercy, and civilization.	false
+character_skills_localised_name_teb_dedicated_nahmud	Dedicated to the Dark Maiden	false
+character_skills_localised_description_teb_dedicated_nahmud	By a combination of inclination, faith and training, this character is aligned with the cults of Nahmud, if not a member outright. Although part of the vaster Myrmidian cults, the various sects of Nahmud favour equality and special education, and are somewhat too fond of secrecy.	false
+character_skills_localised_name_teb_dedicated_fury	Dedicated to Sister Fury	false
+character_skills_localised_description_teb_dedicated_fury	By a combination of inclination, faith and training, this character is aligned with the cults of Sister Fury, if not a member outright. One of Myrmidia's companions in life, Fury's legacy is one of intense, violent, but controlled rage and violence against injustice and destruction.	false
+character_skills_localised_name_teb_dedicated_solkan	Dedicated to Vengeful Solkan	false
+character_skills_localised_description_teb_dedicated_solkan	By a combination of inclination, faith and training, this character is aligned with the cults of the god Solkan, if not a member outright. The merciless god is one of the most ancient, and just as timeless is his unbridled retribution against the corrupted. His is currently a relatively awkward presence, strongest in Remas.	false
+character_skills_localised_name_teb_dedicated_morr	Dedicated to Grim Morr	false
+character_skills_localised_description_teb_dedicated_morr	By a combination of inclination, faith and training, this character is aligned with the cults of the god Morr, if not a member outright. The old god of the dead's legacy is one of fatalism and certainty, and finds its largest seat in Luccini. 	false
+character_skills_localised_name_teb_dedicated_shallya	Dedicated to White Shallya	false
+character_skills_localised_description_teb_dedicated_shallya	By a combination of inclination, faith and training, this character is aligned with the cults of the goddess Shallya, if not a member outright. Her teachings of healing and compassion feel at odds with the world's grimness and darkness, which is also why many flock to her.	false
+character_skills_localised_name_teb_dedicated_verena	Dedicated to Wise Verena	false
+character_skills_localised_description_teb_dedicated_verena	By a combination of inclination, faith and training, this character is aligned with the cults of the goddess Verena, if not a member outright. Like her husband Morr, the blind deity's legacy is not only one of learning and justice, but also one of detached impartiality.	false
+character_skills_localised_name_teb_dedicated_ranald	Dedicated to Smiling Ranald	true
+character_skills_localised_description_teb_dedicated_ranald	By a combination of inclination, faith and training, this character is aligned with the cults of the god Ranald, if not a member outright. He is one of many and sometimes darker aspects, but the lord of fortune was also the only one who could make Morr smile. Somewhat.	true
+character_skills_localised_name_teb_duellist_hero_innate_figuera	Figuera's Techniques	true
+character_skills_localised_description_teb_duellist_hero_innate_figuera	The Duellist is loyal to the teachings of the father of fencing, focused on balance.	true
+character_skills_localised_name_teb_duellist_hero_innate_estevan	Estevan's Techniques	true
+character_skills_localised_description_teb_duellist_hero_innate_estevan	If Figuera is the father of fencing, Estevan is the bastard son. This Duellist uses the off-hand as a lightning-quick defensive tool.	true
+character_skills_localised_name_teb_duellist_hero_innate_casanova	Casanova's Techniques	true
+character_skills_localised_description_teb_duellist_hero_innate_casanova	If Figuera is the father of fencing, Casanova is the impertinent grandchild. Like the adventurous teacher, the Duellist focuses on agility of foot and bedazzling assaults that put an end to the fight as soon as possible.	true
+character_skills_localised_name_teb_duellist_hero_bodyguard	Bodyguard	true
+character_skills_localised_description_teb_duellist_hero_bodyguard	It's good to have someone watching your back against foes looking for a cheap kill. Especially if they know everything about it.	true
+character_skills_localised_name_teb_duellist_hero_figuera_chargedef	Figuera's Eel	true
+character_skills_localised_description_teb_duellist_hero_figuera_chargedef	"You shoulda seen him, he was-a like a capitone! Kinda greasy, too."	true
+character_skills_localised_name_teb_duellist_hero_horse	Warhorse & Brace of Pistols	true
+character_skills_localised_description_teb_duellist_hero_horse	Duellists are usually more comfortable fighting on solid ground rather than on a snorting beast, but they are also adaptable people at heart.	true
+character_skills_localised_name_teb_duellist_hero_ranged_caracole	Caracole	true
+character_skills_localised_description_teb_duellist_hero_ranged_caracole	Charge and fire with all weapons! They won't expect that.	true
+character_skills_localised_name_teb_duellist_hero_ranged_dmg	More Pistols	true
+character_skills_localised_description_teb_duellist_hero_ranged_dmg	Where there is a loaded pistol, there is hope.	true
+character_skills_localised_name_teb_duellist_hero_ranged_ammo	More Powder	true
+character_skills_localised_description_teb_duellist_hero_ranged_ammo	A long mission outside the city requires to be locked and loaded. For Orcs.	true
+character_skills_localised_name_teb_duellist_hero_words_intro	Introduccione	true
+character_skills_localised_description_teb_duellist_hero_words_intro	It is poor form to duel someone without first introducing yourself. Of course, it's a good chance to make the opponent angry and clumsy.	true
+character_skills_localised_name_teb_duellist_hero_words_metodo	Metodologia	true
+character_skills_localised_description_teb_duellist_hero_words_metodo	The Duellist explains in detail, more or less politely and technically, how they'll win. More or less.	true
+character_skills_localised_name_teb_duellist_hero_words_critica	Critica	true
+character_skills_localised_description_teb_duellist_hero_words_critica	The Duellist takes pause to analyse and criticise the opponent's fighting technique. The verbal assault is occasionally polite but always substantial.	true
+character_skills_localised_name_teb_duellist_hero_words_floreo	Ultimos Floreo	true
+character_skills_localised_description_teb_duellist_hero_words_floreo	With a last and complex flourish, the Duellist has a last word on the duel. The opponent likely wishes they were dead at this point.	true
+character_skills_localised_name_teb_duellist_hero_dummy	[this is a dummy, dummy]	true
+character_skills_localised_description_teb_duellist_hero_dummy	[this is a dummy, dummy]	true
+character_skills_localised_name_teb_duellist_hero_estevan_parry	Estevan's Blur	true
+character_skills_localised_description_teb_duellist_hero_estevan_parry	A parrying dagger won't protect you from darts, but a strike will never hurt you if you know your trigonometry.	true
+character_skills_localised_name_teb_duellist_hero_casanova_disarm	Casanova's Onslaught	true
+character_skills_localised_description_teb_duellist_hero_casanova_disarm	A surgical strike at the enemy's sword-hand, and the duel ends before it has even begun. 	true
+character_skills_localised_name_teb_duellist_hero_duel	En Garde!	true
+character_skills_localised_description_teb_duellist_hero_duel	"What do you mean 'You killed my father, prepare to die'? How can you say that when there are about thirty-six pretenders to that role, by today's count! In guardia!"	true
+character_skills_localised_name_teb_duellist_hero_epicwin	Protagonist's Sass	true
+character_skills_localised_description_teb_duellist_hero_epicwin		true
+character_skills_localised_name_teb_duellist_hero_duellists	A Murder of Cronies	true
+character_skills_localised_description_teb_duellist_hero_duellists	The best Duellists tend to draw the attention of colleagues who'd love to challenge and learn from them, in a non-specific order.	true
+character_skills_localised_name_teb_duellist_hero_encarmine	Encarmine Knighthood	true
+character_skills_localised_description_teb_duellist_hero_encarmine	Not all of the really great duellists can dream of becoming a full-pledged Knight Encarmine, but certainly all the Knights Encarmine are great duellists.	true
+character_skills_localised_name_teb_duellist_hero_montante	{{tr:unit_abilities_onscreen_name_teb_montante_passive}}	true
+character_skills_localised_description_teb_duellist_hero_montante		true
+effects_description_teb_freelance_knights_time	Global recruitment duration: %+n for Freelance Knights	true
+effects_description_teb_diplomacy_tilea	Diplomatic relations: %+n with [[img:UI/Flags/mixer_teb_tilea/mon_24.png]][[/img]]Miragliano (Tilea)	true
+effects_description_enable_charge_defence_clean	Attribute: Expert Charge Defence	true
+effects_description_teb_birdmen_buffs	Speed and Missile strength: %+n% for Birdmen of Catrazza (no relations)	true
+effects_description_teb_feint_riposte	Ability: "Feint & Riposte"	true
+effects_description_teb_feint_riposte_cd	Cooldown: %+n% to "Feint & Riposte"	true
+effects_description_teb_duellist_hero_duel	Ability: "En Garde!"	true
+effects_description_teb_duellist_hero_disarm	Ability: "Disarm"	true
+effects_description_teb_duellist_hero_epicwin	Passive ability: "Protagonist's Sass"	true
+effects_description_teb_feint_riposte_duellists_montante	Ability: "Feint & Riposte" for Duellists and Montante Swordsmen	true
+effects_description_teb_crooked_dice	Ability: "{{tr:unit_abilities_onscreen_name_wh3_dlc23_hero_abilities_crooked_dice}}"	false
+effects_description_teb_montante_passive	Passive ability: "{{tr:unit_abilities_onscreen_name_teb_montante_passive}}"	true
+effects_description_teb_roc_broswords	[[col:white]]Unlocks Ussingen Challengers via Renown panel[[/col]]	true
+effects_description_teb_roc_gwatch	[[col:white]]Unlocks the Prince's Own via Renown panel[[/col]]	true
+effects_description_teb_roc_kotss	[[col:white]]Unlocks Knights of the Starry Shield via Renown panel[[/col]]	true
+effects_description_teb_roc_gunn	[[col:white]]Unlocks Gunnslieb's Rustlers via Renown panel[[/col]]	true
+effects_description_tebuary_1_teb_duellist_hero	[[col:white]]A mercenary combat specialist and spy at your service[[/col]]	true
+effects_description_tebuary_1_teb_duellist_hero_bis	[[col:yellow]]The agent will spawn at your capital settlement (usable once every 20[[img:icon_turns]][[/img]])[[/col]]	true
+effects_description_tebuary_1_teb_duellist_hero_req	[[col:yellow]]Requires a City (growing primary settlements)[[/col]]	true
+effect_bundles_localised_title_tebuary_1_teb_duellist_hero_disable	Master Duellists Turnover	false
+effect_bundles_localised_description_tebuary_1_teb_duellist_hero_disable	Master Duellist Contract cannot be renewed.	false
+effect_bundles_localised_title_tebuary_1_teb_duellist_hero	Master Duellist Contract	false
+effect_bundles_localised_description_tebuary_1_teb_duellist_hero	Master Duellists can be recruited factionwide and with increased rank.	false
+land_units_onscreen_name_teb_montante_greatswords	Montante Swordsmen	true
+land_units_onscreen_name_teb_broken_lances	Broken Lances	true
+land_units_onscreen_name_teb_noble_retinue	Noble Retinue	true
+land_units_onscreen_name_teb_encarmine	Knights Encarmine	true
+land_units_onscreen_name_teb_conqui_lancers	Lancers	true
+land_units_onscreen_name_teb_kotrs	Knights of the Righteous Spear	true
+land_units_onscreen_name_teb_freelance_knights	Freelance Knights	true
+land_units_onscreen_name_teb_militia_knights	Carlsson Militia	true
+land_units_onscreen_name_teb_bwatch	Black Watch	true
+land_units_onscreen_name_teb_duellists	Duellists	true
+land_units_onscreen_name_teb_duellist_hero	Master Duellist	true
+land_units_onscreen_name_teb_duellist_hero_horse	Master Duellist	true
+land_units_onscreen_name_teb_duellist_hero_bhorse	Master Duellist	true
+land_units_onscreen_name_teb_duellist_hero_encarmine	Knight Duellist Encarmine	true
+land_units_onscreen_name_teb_roc_broswords	Ussingen Challengers (Broken Lances)	true
+land_units_onscreen_name_teb_roc_gwatch	The Prince's Own (Black Watch)	true
+land_units_onscreen_name_teb_roc_kotss	Knights of the Starry Shield (Knights of the Righteous Spear)	true
+land_units_onscreen_name_teb_roc_gunn	Gunnslieb's Rustlers (Light Scouts)	true
+land_units_onscreen_name_teb_venators	Voland's Venators	true
+land_units_onscreen_name_teb_vespero	Vespero's Vendetta (Duellists)	true
+land_units_onscreen_name_teb_origo	Knights of Origo	true
+land_units_onscreen_name_teb_birdmen	Birdmen of Catrazza	true
+loading_screen_quotes_description_teb_militia_knights	Well-equipped and hand-picked by the mercenary prince Sven Carlsson, these cavalrymen are a solid force.	true
+loading_screen_quotes_description_teb_freelance_knights	Wealthy horsemen fighting in the well-known Bretonnian style.	true
+loading_screen_quotes_description_teb_bwatch	Sitting in a shade of grey between Order of the Eagle and Estalian Inquisition, the Black Watch is made of the most fanatical and stubborn among knightly aristocracy.	true
+loading_screen_quotes_description_teb_conqui_lancers	Good horses and fine steel moving fast on the battlefield.	true
+loading_screen_quotes_description_teb_kotrs	The Order of the Eagle is the armed protector of Myrmidia on the battlefield.	true
+loading_screen_quotes_description_teb_noble_retinue	The Condottieri's own relatives may make up their bodyguard or crack unit.	true
+loading_screen_quotes_description_teb_encarmine	Ostentatious and lethal with their red enamelled armour and peculiar dual-wielding techniques, the Knights Encarmine are a spoiled fury on the battlefield.	true
+loading_screen_quotes_description_teb_montante_greatswords	Big swords can help in cutting the teeth of a pikeline.	true
+loading_screen_quotes_title_teb_militia_knights	Carlsson Militia	true
+loading_screen_quotes_title_teb_freelance_knights	Knights	true
+loading_screen_quotes_title_teb_bwatch	Black Watch	true
+loading_screen_quotes_title_teb_conqui_lancers	Lancers	true
+loading_screen_quotes_title_teb_kotrs	Knights of the Righteous Spear	true
+loading_screen_quotes_title_teb_noble_retinue	Noble Retinue	true
+loading_screen_quotes_title_teb_encarmine	Knights Encarmine	true
+loading_screen_quotes_title_teb_montante_greatswords	Montante Swordsmen	true
+loading_screen_quotes_description_teb_venators	"They're barely even proper soldiers. No discipline, no uniforms and the worst breath you've ever smelt on anyone that wasn't an Ogre. So why do they fight like the personal guard of the Emperor?"	true
+loading_screen_quotes_description_teb_vespero	The swish of a cloak here, a twirl there, a dagger in the ribs of the bedazzled opponent. Determined, efficient, fashionable, like Vespero and his duellists.	true
+loading_screen_quotes_description_teb_origo	After the loss of the monastery of Saint Origo in the heathen lands, the "Frothers" crusade with sweet abandon under blood-red banners. "Only the Sword Purifies."	true
+loading_screen_quotes_title_teb_venators	Voland's Venators	true
+loading_screen_quotes_title_teb_vespero	Vespero's Vendetta	true
+loading_screen_quotes_title_teb_origo	Knights of Origo	true
+unit_set_to_mp_unit_caps_localised_name_mp_teb_roc_broswords	Ussingen Challengers	true
+unit_set_to_mp_unit_caps_localised_name_mp_teb_roc_gwatch	The Prince's Own	true
+unit_set_to_mp_unit_caps_localised_name_mp_teb_venators	Voland's Venators	true
+unit_set_to_mp_unit_caps_localised_name_mp_teb_vespero	Vespero's Vendetta	true
+unit_set_to_mp_unit_caps_localised_name_mp_teb_origo	Knights of Origo	true
+unit_set_to_mp_unit_caps_localised_name_mp_teb_noble_retinue	Noble Retinue	true
+unit_set_to_mp_unit_caps_localised_name_mp_teb_encarmine	Knights Encarmine	true
+unit_set_to_mp_unit_caps_localised_name_mp_teb_bwatch	Black Watch	true
+unit_set_to_mp_unit_caps_localised_name_mp_teb_roc_kotss	Knights of the Starry Shield	true
+unit_set_to_mp_unit_caps_localised_name_mp_teb_roc_gunn	Gunnslieb's Rustlers	true
+unit_set_to_mp_unit_caps_localised_name_mp_teb_birdmen	Birdmen of Catrazza	true
+unit_set_to_mp_unit_caps_localised_name_mp_teb_duellists	Duellists	true
+pooled_resources_display_name_teb_duellist_hero_PR	Required Building: \\n\\nCity (most major settlements level 4).	true
+pooled_resources_description_teb_duellist_hero_PR		true
+special_ability_phases_onscreen_name_teb_dirty_fighting	[[col:red]]Dirty Fighting[[/col]]	true
+special_ability_phases_onscreen_name_teb_contact_blind	[[col:red]][[img:ui/battle ui/ability_icons/teb_contact_blind.png]][[/img]]Blinding Light[[/col]]	true
+ui_unit_bullet_point_enums_tooltip_teb_dirty_fighting	A life in the gutters or worse teaches that dust, spit and generally unsporting moves are all fair weapons in war and... war.	true
+ui_unit_bullet_point_enums_onscreen_name_teb_dirty_fighting	Dirty Fighters	true
+ui_unit_bullet_point_enums_onscreen_name_teb_cloak&dagger	Cloak and Dagger	true
+ui_unit_bullet_point_enums_tooltip_teb_cloak&dagger	The peculiar dual wielding technique native to Tilea is used to perfection by Vespero's men. The dagger-hand beguiles and distracts the foe with a strip of cloak until one of the blades strikes home.	true
+ui_unit_groupings_onscreen_teb_duellist_hero	Duel Specialist	true
+ui_unit_groupings_onscreen_teb_duellist_hero_horse	Pistol Specialist	true
+units_custom_battle_mounts_mount_name_teb_duellist_heroteb_duellist_hero_horse	Warhorse & Brace of Pistols	true
+units_custom_battle_mounts_mount_name_teb_duellist_heroteb_duellist_hero_bhorse	Barded Warhorse & Brace of Pistols	true
+unit_abilities_onscreen_name_teb_roc_gunn_lasso	Lassos	true
+unit_abilities_tooltip_text_teb_roc_gunn_lasso	In the end, routing foes are just different cattle to steal.	true
+unit_abilities_onscreen_name_teb_roc_kotss_aura	Bellona's Radiance	true
+unit_abilities_tooltip_text_teb_roc_kotss_aura	A cry of "Lo' and behold, the rising sun in the east!" bears more meaning while battling undead in the dusk.	true
+unit_abilities_onscreen_name_teb_feint_riposte	Feint and Riposte	true
+unit_abilities_tooltip_text_teb_feint_riposte	There is an undeniable grace in the art of swordsmanship. 	true
+unit_abilities_onscreen_name_teb_duellist_hero_duel	En Garde!	true
+unit_abilities_tooltip_text_teb_duellist_hero_duel	The Duellist's challenge is undeniable and verbose.	true
+unit_abilities_onscreen_name_teb_duellist_hero_disarm	Disarm	true
+unit_abilities_tooltip_text_teb_duellist_hero_disarm	"You are so ugly that even your sword runs away from you!"	true
+unit_abilities_onscreen_name_teb_duellist_hero_epicwin	Protagonist's Sass	true
+unit_abilities_tooltip_text_teb_duellist_hero_epicwin	Fear the duellist who won't give in, but woe unto his foe if the diestro knows victory is in his expensive pocket!	true
+unit_abilities_onscreen_name_teb_bwatch	In Her Name	true
+unit_abilities_tooltip_text_teb_bwatch	The Black Watch may lack the technique or the toughness of some veterans accompanying them, but there is untapped savagery in certain minds.	true
+unit_abilities_onscreen_name_teb_montante_passive	The Challenge	true
+unit_abilities_tooltip_text_teb_montante_passive	Someone, somewhere in that army, is doubting the valour of the duellists or their compatriots'.	true
+unit_abilities_onscreen_name_teb_venators	Last One To Die's a Sissy!	true
+unit_abilities_tooltip_text_teb_venators	With a hangover-defying cry, the Venators throw themselves into the melee, before heroically liberating the enemy baggage.	true
+unit_abilities_onscreen_name_teb_birdmen	Up and Under	true
+unit_abilities_tooltip_text_teb_birdmen	"'Tis simple, my lord. I have a cunning plan! First we buzz in low, hedge-hopping for good measure. Then it's up and under and in from the sun. Keeping an eye out for Archie, of course. Corkscrew and pull out, trying not to prang. Then the wingies will strafe. My number two is in and out and we're away!"\\n\\n"Can you say that again, more slowly?"	true
+unit_description_short_texts_text_teb_montante_greatswords	Greatswords are uncommon in the south, and the accomplished duellists who wield them can be found challenging entire regiments on bridges for sport.	true
+unit_description_short_texts_text_teb_broken_lances	Tilean knights would often fight in 'broken' or unaffiliated groups and assemble for daring charges.	true
+unit_description_short_texts_text_teb_noble_retinue	The Condottieri's own relatives, heirs to the Tilean Knights who bested the Bretonnians at Ravola.	true
+unit_description_short_texts_text_teb_encarmine	Ostentatious and lethal with their red enamelled armour and peculiar dual-wielding techniques, the Knights Encarmine are a spoiled fury on the battlefield.	true
+unit_description_short_texts_text_teb_conqui_lancers	Good horses and fine steel moving fast on the battlefield.	true
+unit_description_short_texts_text_teb_kotrs	The Order of the Eagle is the armed protector of Myrmidia on the battlefield.	true
+unit_description_short_texts_text_teb_freelance_knights	Lance formations of Bretonnians who got mired in the Borderlands, mixed with distant heirs, squires and emulators. Fairly well-equipped and trained, but distinctly delusional.	true
+unit_description_short_texts_text_teb_militia_knights	A solid force trained after the template of Sven Carlsson's regiment, often even hand-picked by the mercenary prince himself.	true
+unit_description_short_texts_text_teb_bwatch	Sitting in a shade of grey between Order of the Eagle and Estalian Inquisition, the Black Watch is made of the most fanatical and stubborn among knightly aristocracy.	true
+unit_description_short_texts_text_teb_duellists	The contentious duellists of the south are famous for their skill and eccentricity. This is twice as true for those who eschew the protection of both armour and shield.	true
+unit_description_short_texts_text_teb_duellist_hero	Tilea and Estalia are home to some of the best duellists in the Old World, never long in one place if money, whims and desires have a say in it.	true
+unit_description_short_texts_text_teb_roc_broswords	Little did the Imperial Reiksguard suspect that they would be kept at bay by a bunch of tilean knights, during the disorienting battle of Ussingen Woods, near Eilhart. 	true
+unit_description_short_texts_text_teb_roc_gwatch	Sent by the Inquisition to check on Lupio Sunscryer's eccentricity, these watchmen fell instead in the corruption themselves... perhaps even of a Darker Prince than Lupio.	true
+unit_description_short_texts_text_teb_roc_kotss	These Knights' charge and fervour are so ardent they're said to make dawn rise in the darkest lands.	true
+unit_description_short_texts_text_teb_roc_gunn	The Cult of Gunndred, God of Rustlers and Blackmail, has been expanding and marauding across the most lawless lands of the Border Princes. Gunnslieb's band is testament to their increased confidence.	true
+unit_description_short_texts_text_teb_venators	"They're barely even proper soldiers. No discipline, no uniforms and the worst breath you've ever smelt on anyone that wasn't an Ogre. So why do they fight like the personal guard of the Emperor?"	true
+unit_description_short_texts_text_teb_vespero	The swish of a cloak here, a twirl there, a dagger in the ribs of the bedazzled opponent. Determined, efficient, fashionable, like Vespero and his duellists.	true
+unit_description_short_texts_text_teb_origo	After the loss of the monastery of Saint Origo in the heathen lands, the "Frothers" crusade with sweet abandon under blood-red banners. \\n"Only the Sword Purifies."	true
+unit_description_short_texts_text_teb_birdmen	These "Magnificent men in their flying machines" are daring daredevils and marksmen who fly on canvas wings and snatch victory from above.	true
+agent_subtypes_onscreen_name_override_wh_main_brt_cha_de_raker_0	Legendary Paladin	true
+agent_subtypes_description_text_override_wh_main_brt_cha_de_raker_0	Known for single-handedly lifting the Siege of Lovarre, Sir de Raker returns to complete more tasks for the Lady.	true
+ancillaries_onscreen_name_wh_main_anc_mount_brt_de_raker_barded_warhorse	Barded Warhorse	true
+ancillaries_colour_text_wh_main_anc_mount_brt_de_raker_barded_warhorse	The barded steeds of the nobles are the greatest chargers from a nation that prides itself on its equestrian pedigree.	true
+ancillaries_onscreen_name_wh_main_anc_mount_brt_de_raker_dismounted	Dismounted	true
+ancillaries_colour_text_wh_main_anc_mount_brt_de_raker_dismounted	A champion of the common man, this noble is prefers to fight alongside those he protects.	true
+ancillaries_onscreen_name_wh_main_anc_mount_brt_de_raker_pegasus	Pegasus	false
+ancillaries_colour_text_wh_main_anc_mount_brt_de_raker_pegasus	A pegasus is stronger and faster than even the mightiest warhorse, and the beast can fly, able to take his rider high into the air to battle in the skies.	false
+ancillaries_onscreen_name_wh_main_anc_enchanted_item_brt_de_raker_token_damsel	Token of the Damsel	false
+ancillaries_colour_text_wh_main_anc_enchanted_item_brt_de_raker_token_damsel	A priceless artefact, gifted to Sir de Raker by the Lady of Lovarre, it protects the user from all kinds of harm.	false
+campaign_payload_ui_details_description_dummy_spawn_de_raker	Unlock Hero: Sir de Raker	false
+character_skills_localised_name_wh_main_innate_brt_de_raker	Victor of Lovarre	true
+character_skills_localised_description_wh_main_innate_brt_de_raker	Single-handedly lifting the Siege of Lovarre and slaughtering all of the Tilean mercenaries, Sir de Raker's feats are known throughout the realm.	true
+character_skills_localised_name_wh_main_skill_brt_de_raker_special_infamous	Infamous	false
+character_skills_localised_description_wh_main_skill_brt_de_raker_special_infamous	Sir de Raker's deeds are legend. Both to friend and foe.	false
+character_skills_localised_name_wh_main_skill_brt_de_raker_special_holy_fury	Holy Fury	false
+character_skills_localised_description_wh_main_skill_brt_de_raker_special_holy_fury	"Blazing with the Lady's light, Sir de Raker stepped out of the gates alone, slaughtering the Tileans to the last man."	false
+character_skills_localised_name_wh_main_skill_brt_de_raker_special_lady_champion	The Lady's Champion	false
+character_skills_localised_description_wh_main_skill_brt_de_raker_special_lady_champion	All heroes of Bretonnia have earned their spurs.	false
+character_skills_localised_name_wh_main_skill_brt_de_raker_unique_bane_tileans	Bane of Tileans	false
+character_skills_localised_description_wh_main_skill_brt_de_raker_unique_bane_tileans	Single-handedly wiping out an army of mercenaries is bound to put the fear in any Tilean's heart. Not that they had one in the first place.	false
+character_skills_localised_name_wh_main_skill_brt_de_raker_unique_righteous_slaughter	Righteous Slaughter	false
+character_skills_localised_description_wh_main_skill_brt_de_raker_unique_righteous_slaughter	"Soon, after much bloodshed, the Tileans routed, but de Raker gave no quarter. Even as they fell and begged for mercy he continued to slaughter the enemies of Bretonnia."	false
+character_skills_localised_name_wh_main_skill_brt_de_raker_mount_barded_warhorse	Barded Warhorse	true
+character_skills_localised_description_wh_main_skill_brt_de_raker_mount_barded_warhorse	The finest horses in the Old World, bred for their endurance and fiery temperament, barded for further protection.	true
+character_skills_localised_name_wh_main_skill_brt_de_raker_mount_dismounted	Dismounted	true
+character_skills_localised_description_wh_main_skill_brt_de_raker_mount_dismounted	A champion of the common man, this noble is prefers to fight alongside those he protects.	true
+character_skills_localised_name_wh_main_skill_brt_de_raker_mount_pegasus	Pegasus	false
+character_skills_localised_description_wh_main_skill_brt_de_raker_mount_pegasus	Stronger and faster than the mightiest warhorse, these intelligent beasts are exceptionally loyal to their noble masters.	false
+character_skills_localised_name_wh_main_skill_brt_de_raker_item_token_damsel	Token of the Damsel	true
+character_skills_localised_description_wh_main_skill_brt_de_raker_item_token_damsel		true
+land_units_onscreen_name_wh_main_brt_cha_de_raker_0	Sir de Raker	true
+land_units_onscreen_name_wh_main_brt_cha_de_raker_1	Sir de Raker	true
+land_units_onscreen_name_wh_main_brt_cha_de_raker_2	Sir de Raker	true
+loading_screen_quotes_title_wh_main_brt_cha_de_raker_0	Sir de Raker	false
+loading_screen_quotes_description_wh_main_brt_cha_de_raker_0	A blessed hero of Bretonnia, Sir de Raker slaughters his way through armies in the name of the Lady.	false
+loading_screen_quotes_bulletpoints_wh_main_brt_cha_de_raker_0	[[img:ui/skins/default/icon_stat_armour.png]][[/img]]Armoured & [[img:ui/skins/default/modifier_icon_shield.png]][[/img]]shielded||[[img:ui/skins/default/modifier_icon_bonus_vs_large.png]][[/img]]Anti-large	false
+missions_localised_title_wh_main_mis_kill_entities_de_raker	Victor of Lovarre	false
+missions_localised_description_wh_main_mis_kill_entities_de_raker	"That night, when a fresh surge of Tilean Mercenaries assaulted the keep, Sir de Raker stepped out of the gates alone. The Tileans' initial bemusement on seeing a single knight arrive to fight them, turned to fear when the living saint began to blaze with the Lady's light. After much bloodshed, the Tileans routed, but de Raker gave no quarter. Even as they fell and begged for mercy he continued to slaughter the enemies of Bretonnia."	false
+missions_localised_mission_completed_text_wh_main_mis_kill_entities_de_raker	Success! You have achieved one of your goals.	false
+missions_localised_title_wh_main_mis_kill_entities_de_raker_2	Victor of Lovarre	false
+missions_localised_description_wh_main_mis_kill_entities_de_raker_2	"That night, when a fresh surge of Tilean Mercenaries assaulted the keep, Sir de Raker stepped out of the gates alone. The Tileans' initial bemusement on seeing a single knight arrive to fight them, turned to fear when the living saint began to blaze with the Lady's light. After much bloodshed, the Tileans routed, but de Raker gave no quarter. Even as they fell and begged for mercy he continued to slaughter the enemies of Bretonnia."	false
+missions_localised_mission_completed_text_wh_main_mis_kill_entities_de_raker_2	Success! You have achieved one of your goals.	false
+units_custom_battle_mounts_mount_name_wh_main_brt_cha_de_raker_0wh_main_brt_cha_de_raker_1	Barded Warhorse	true
+units_custom_battle_mounts_localised_description_wh_main_brt_cha_de_raker_0wh_main_brt_cha_de_raker_1	The finest horses in the Old World, bred for their endurance and fiery temperament, barded for further protection.	false
+units_custom_battle_mounts_mount_name_wh_main_brt_cha_de_raker_0wh_main_brt_cha_de_raker_2	Pegasus	false
+units_custom_battle_mounts_localised_description_wh_main_brt_cha_de_raker_0wh_main_brt_cha_de_raker_2	Stronger and faster than the mightiest warhorse, these intelligent beasts are exceptionally loyal to their noble masters.	false
+unit_description_historical_texts_text_wh_main_unit_long_text_brt_de_raker_0	Sir de Raker was a fearsome Grail Knight of Bretonnia, who single-handedly ended the Tilean siege of Lovarre. Summoned by the Lady to relieve the siege of Lovarre, the Grail Knight mercilessly eliminated the entire Tilean army, mercenaries included, in an onslaught that did not stop until every last Tilean was dead. Turning to the defenders of Lovarre, their faces a mixture of fear and awe, Sir de Raker instructed the keep's lord to return his daughter's favour and give her his thanks. With this, de Raker departed, his holy task complete.	false
+unit_description_short_texts_text_wh_main_unit_short_text_brt_de_raker_0	A blessed hero of Bretonnia, Sir de Raker slaughters his way through armies in the name of the Lady.	true

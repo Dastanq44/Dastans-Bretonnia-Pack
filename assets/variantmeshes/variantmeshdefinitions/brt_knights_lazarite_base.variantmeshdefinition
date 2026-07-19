@@ -1,0 +1,95 @@
+<VARIANT_MESH>
+<SLOT name="hospital skins" >
+
+
+<VARIANT_MESH>  1a==
+
+	<SLOT name="head" >
+		<VARIANT_MESH_REFERENCE definition="VariantMeshes/VariantMeshDefinitions/brt_knights_lazarite_helmet_set1.VariantMeshDefinition" />
+		<VARIANT_MESH_REFERENCE definition="VariantMeshes/VariantMeshDefinitions/brt_holy_knights_helmet_set1.VariantMeshDefinition" />
+	</SLOT>
+	<SLOT name="body" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_lazarite\torso\brt_knights_lazarite_body_01.wsmodel" >
+			<META_DATA>audio_entity_type:wh_human_male_bret_french</META_DATA>			<META_DATA>audio_armour_type:plate</META_DATA></VARIANT_MESH>
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_lazarite\torso\brt_knights_lazarite_body_02.wsmodel" >
+			<META_DATA>audio_entity_type:wh_human_male_bret_french</META_DATA>			<META_DATA>audio_armour_type:plate</META_DATA></VARIANT_MESH>
+	</SLOT>
+	<SLOT name="cape" probability ="0.5"  >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_lazarite\cape\brt_knights_lazarite_cape_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_lazarite\cape\brt_knights_lazarite_cape_02.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_lazarite\cape\brt_knights_lazarite_cape_03.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_lazarite\cape\brt_knights_lazarite_cape_04.wsmodel" />
+	</SLOT>
+	<SLOT name="legs" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_hospital\legs\brt_knights_hospital_legs_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_hospital\legs\brt_knights_hospital_legs_02.wsmodel" />
+	</SLOT>
+
+</VARIANT_MESH>
+
+<VARIANT_MESH>  	1b==
+
+	<SLOT name="head" >
+		<VARIANT_MESH_REFERENCE definition="VariantMeshes/VariantMeshDefinitions/brt_knights_lazarite_helmet_set1.VariantMeshDefinition" />
+		<VARIANT_MESH_REFERENCE definition="VariantMeshes/VariantMeshDefinitions/brt_holy_knights_helmet_set1.VariantMeshDefinition" />
+	</SLOT>
+	<SLOT name="body" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_lazarite\torso\brt_knights_lazarite_body_03.wsmodel" >
+			<META_DATA>audio_entity_type:wh_human_male_bret_french</META_DATA>			<META_DATA>audio_armour_type:plate</META_DATA></VARIANT_MESH>
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_lazarite\torso\brt_knights_lazarite_body_04.wsmodel" >
+			<META_DATA>audio_entity_type:wh_human_male_bret_french</META_DATA>			<META_DATA>audio_armour_type:plate</META_DATA></VARIANT_MESH>
+	</SLOT>
+	<SLOT name="cape" probability ="0.5"  >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_lazarite\cape\brt_knights_lazarite_cape_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_lazarite\cape\brt_knights_lazarite_cape_02.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_lazarite\cape\brt_knights_lazarite_cape_03.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_lazarite\cape\brt_knights_lazarite_cape_04.wsmodel" />
+	</SLOT>
+	<SLOT name="legs" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_hospital\legs\brt_knights_hospital_legs_03.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_hospital\legs\brt_knights_hospital_legs_04.wsmodel" />
+	</SLOT>
+
+</VARIANT_MESH>
+
+<VARIANT_MESH>  1c==
+
+	<SLOT name="head" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_lazarite\head\brt_knights_lazarite_helmet_04.wsmodel" />
+        <VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_lazarite\head\brt_knights_lazarite_helmet_05.wsmodel" />
+	</SLOT>
+	<SLOT name="body" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_lazarite\torso\brt_knights_lazarite_body_01.wsmodel" >
+			<META_DATA>audio_entity_type:wh_human_male_bret_french</META_DATA>			<META_DATA>audio_armour_type:plate</META_DATA></VARIANT_MESH>
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_lazarite\torso\brt_knights_lazarite_body_02.wsmodel" >
+			<META_DATA>audio_entity_type:wh_human_male_bret_french</META_DATA>			<META_DATA>audio_armour_type:plate</META_DATA></VARIANT_MESH>
+	</SLOT>
+	<SLOT name="legs" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_hospital\legs\brt_knights_hospital_legs_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_hospital\legs\brt_knights_hospital_legs_02.wsmodel" />
+	</SLOT>
+
+</VARIANT_MESH>
+
+<VARIANT_MESH>  	1d==
+
+	<SLOT name="head" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_lazarite\head\brt_knights_lazarite_helmet_04.wsmodel" />
+        <VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_lazarite\head\brt_knights_lazarite_helmet_05.wsmodel" />
+	</SLOT>
+	<SLOT name="body" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_lazarite\torso\brt_knights_lazarite_body_03.wsmodel" >
+			<META_DATA>audio_entity_type:wh_human_male_bret_french</META_DATA>			<META_DATA>audio_armour_type:plate</META_DATA></VARIANT_MESH>
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_lazarite\torso\brt_knights_lazarite_body_04.wsmodel" >
+			<META_DATA>audio_entity_type:wh_human_male_bret_french</META_DATA>			<META_DATA>audio_armour_type:plate</META_DATA></VARIANT_MESH>
+	</SLOT>
+	<SLOT name="legs" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_hospital\legs\brt_knights_hospital_legs_03.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_hospital\legs\brt_knights_hospital_legs_04.wsmodel" />
+	</SLOT>
+
+</VARIANT_MESH>
+
+</SLOT>
+
+</VARIANT_MESH>

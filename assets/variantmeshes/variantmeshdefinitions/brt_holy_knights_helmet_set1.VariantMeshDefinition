@@ -1,0 +1,27 @@
+<VARIANT_MESH>
+	<SLOT name="head" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_holy_knights\head\brt_holy_knights_helmet_01.wsmodel" />
+        <VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_holy_knights\head\brt_holy_knights_helmet_02.wsmodel" />
+        <VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_holy_knights\head\brt_holy_knights_helmet_03.wsmodel" />
+        <VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_holy_knights\head\brt_holy_knights_helmet_04.wsmodel" />
+        <VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_holy_knights\head\brt_holy_knights_helmet_05.wsmodel" />
+	</SLOT>
+	<SLOT name="cover" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_holy_knights\head\brt_holy_knights_helmet_acc_01.wsmodel"/>
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_holy_knights\head\brt_holy_knights_helmet_acc_02.wsmodel"/>
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_holy_knights\head\brt_holy_knights_helmet_acc_03.wsmodel"/>
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_holy_knights\head\brt_holy_knights_helmet_acc_04.wsmodel"/>
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_holy_knights\head\brt_holy_knights_helmet_acc_05.wsmodel"/>
+        <VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_holy_knights\head\brt_holy_knights_helmet_acc_06.wsmodel"/>
+	</SLOT>
+	<SLOT name="accessories" probability ="0.5" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_holy_knights\head\brt_holy_knights_helmet_acc_07.wsmodel"/>
+	</SLOT>
+	<SLOT name="crest" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_grail_knights\head\brt_grail_knights_crest_01.wsmodel"/>
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_grail_knights\head\brt_grail_knights_crest_02.wsmodel"/>
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_grail_knights\head\brt_grail_knights_crest_03.wsmodel"/>
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_grail_knights\head\brt_grail_knights_crest_04.wsmodel"/>
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_grail_knights\head\brt_grail_knights_crest_05.wsmodel"/>
+	</SLOT>
+</VARIANT_MESH>

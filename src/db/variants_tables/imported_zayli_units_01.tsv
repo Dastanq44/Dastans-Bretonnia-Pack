@@ -1,0 +1,6 @@
+variant_name	tech_folder	variant_filename	low_poly_filename	mount_scale	scale	scale_variation	super_low_poly_filename
+#variants_tables;6;db/variants_tables/imported_zayli_units_01
+zayli_knights_of_the_realm_swords		zayli_knights_of_the_realm_swords		1.0000	1.0000	0.0400	
+zayli_foot_knight		zayli_foot_knight		1.0000	1.0450	0.0300	
+zayli_paladins		zayli_paladins		1.0000	1.0900	0.0300	
+zayli_mounted_squires		zayli_mounted_squires		1.0000	1.0000	0.0300	

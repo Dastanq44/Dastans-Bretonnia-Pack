@@ -1,0 +1,12 @@
+key	faction	soldier_type	unit_variant	subculture	primary_colour_hex	secondary_colour_hex	tertiary_colour_hex
+#unit_variants_colours_tables;3;db/unit_variants_colours_tables/imported_extra_rors_01
+19940826001		soldier	mrd_brt_cav_grail_guardians_ror		891012	235E1F	000000
+19940826002		soldier	mrd_brt_cav_grail_knights_1_ror		D6AB4D	262B88	000000
+19940826003		soldier	mrd_brt_cav_pegasus_knights_1_ror		F1EFEF	251212	000000
+19940826004		soldier	mrd_brt_cav_royal_pegasus_knights_ror		5A276B	F1EFEF	000000
+19940826008		soldier	mrd_brt_cav_grail_knights_2_ror		D6AB4D	235E1F	000000
+949920250424		soldier	mrd_brt_bloodwind_hippogryph_ror		D8191D	FFC30E	E7E7E7
+20250424134		mount	mrd_brt_morningstar_knights_ror		FF0000	FF0000	FF0000
+20250424135		soldier	mrd_brt_morningstar_knights_ror		FF0000	FF0000	FF0000
+11256512040		soldier	alexx_brt_cav_knights_errant_ror		1C431C	AD9314	000000
+11256512041		soldier	alexx_brt_cav_knights_errant_ror		AD9314	1C431C	000000

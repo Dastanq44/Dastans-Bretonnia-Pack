@@ -1,0 +1,10 @@
+unit	faction_override	character_level
+#campaign_mercenary_unit_character_level_restrictions_tables;1;db/campaign_mercenary_unit_character_level_restrictions_tables/imported_extra_rors_01
+mrd_brt_cav_pegasus_knights_1_ror		24
+mrd_brt_cav_grail_knights_1_ror		32
+mrd_brt_cav_royal_pegasus_knights_ror		36
+mrd_brt_cav_grail_guardians_ror		34
+mrd_brt_cav_grail_knights_2_ror		30
+mrd_brt_bloodwind_hippogryph_ror		38
+mrd_brt_morningstar_knights_ror		26
+alexx_brt_cav_knights_errant_ror		15

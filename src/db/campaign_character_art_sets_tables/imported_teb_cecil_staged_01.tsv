@@ -1,0 +1,5 @@
+﻿art_set_id	agent_type	culture	subculture	faction	is_custom	is_male	agent_subtype	campaign_map_scale	prebattle_separation_offset
+#campaign_character_art_sets_tables;7;db/campaign_character_art_sets_tables/imported_teb_cecil_staged_01
+teb_duellist_hero_01	spy				false	true	teb_duellist_hero	1.0000	0.0000
+teb_duellist_hero_02	spy				false	true	teb_duellist_hero	1.0000	0.0000
+teb_duellist_hero_03	spy				false	true	teb_duellist_hero	1.0000	0.0000

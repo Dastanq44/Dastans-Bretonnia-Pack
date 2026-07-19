@@ -1,0 +1,20 @@
+﻿variant_name	tech_folder	variant_filename	low_poly_filename	mount_scale	scale	scale_variation	super_low_poly_filename
+#variants_tables;6;db/variants_tables/imported_holy_orders_staged_01
+mnt_barded_warhorse_brt_knights_hospital		mnt_barded_warhorse_brt_knights_hospital	hr1\brt\brt_horse\imposter\brt_horse_armoured_random_colours_imposter	1.0000	1.0000	0.0500	
+mnt_barded_warhorse_brt_knights_lazarite		mnt_barded_warhorse_brt_knights_lazarite	hr1\brt\brt_horse\imposter\brt_horse_armoured_random_colours_imposter	1.0000	1.0000	0.0500	
+mnt_barded_warhorse_brt_knights_outremer		mnt_barded_warhorse_brt_knights_outremer	hr1\brt\brt_horse\imposter\brt_horse_armoured_random_colours_imposter	1.0000	1.0000	0.0500	
+mnt_barded_warhorse_brt_knights_sepulchre		mnt_barded_warhorse_brt_knights_sepulchre	hr1\brt\brt_horse\imposter\brt_horse_armoured_random_colours_imposter	1.0000	1.0000	0.0500	
+mnt_barded_warhorse_brt_knights_temple		mnt_barded_warhorse_brt_knights_temple	hr1\brt\brt_horse\imposter\brt_horse_armoured_random_colours_imposter	1.0000	1.0000	0.0500	
+wh_main_brt_cav_knights_hospital_0		wh_main_brt_cav_knights_hospital_0	hu1\brt\brt_grail_knights\low_poly\brt_grail_knights_lowlod	1.0000	1.0000	0.0500	hu1\imposter\humanoid_imposter
+wh_main_brt_cav_knights_ibelin_ror_0		wh_main_brt_cav_knights_ibelin_ror_0	hu1\brt\brt_grail_knights\low_poly\brt_grail_knights_lowlod	1.0000	1.0000	0.0500	hu1\imposter\humanoid_imposter
+wh_main_brt_cav_knights_lazarite_0		wh_main_brt_cav_knights_lazarite_0	hu1\brt\brt_grail_knights\low_poly\brt_grail_knights_lowlod	1.0000	1.0000	0.0500	hu1\imposter\humanoid_imposter
+wh_main_brt_cav_knights_outremer_0		wh_main_brt_cav_knights_outremer_0	hu1\brt\brt_grail_knights\low_poly\brt_grail_knights_lowlod	1.0000	1.0000	0.0500	hu1\imposter\humanoid_imposter
+wh_main_brt_cav_knights_sepulchre_0		wh_main_brt_cav_knights_sepulchre_0	hu1\brt\brt_grail_knights\low_poly\brt_grail_knights_lowlod	1.0000	1.0000	0.0500	hu1\imposter\humanoid_imposter
+wh_main_brt_cav_knights_temple_0		wh_main_brt_cav_knights_temple_0	hu1\brt\brt_grail_knights\low_poly\brt_grail_knights_lowlod	1.0000	1.0000	0.0500	hu1\imposter\humanoid_imposter
+wh_main_brt_cav_poulain_knights_0		wh_main_brt_cav_poulain_knights_0	hu1\brt\brt_grail_knights\low_poly\brt_grail_knights_lowlod	1.0000	1.0000	0.0500	hu1\imposter\humanoid_imposter
+wh_main_brt_inf_knights_hospital_0		wh_main_brt_inf_knights_hospital_0	hu1\brt\brt_grail_knights\low_poly\brt_grail_knights_lowlod	1.0000	1.0000	0.0500	hu1\imposter\humanoid_imposter
+wh_main_brt_inf_knights_lazarite_0		wh_main_brt_inf_knights_lazarite_0	hu1\brt\brt_grail_knights\low_poly\brt_grail_knights_lowlod	1.0000	1.0000	0.0500	hu1\imposter\humanoid_imposter
+wh_main_brt_inf_knights_outremer_0		wh_main_brt_inf_knights_outremer_0		1.0000	1.0000	0.0500	
+wh_main_brt_inf_knights_sepulchre_0		wh_main_brt_inf_knights_sepulchre_0	hu1\brt\brt_grail_knights\low_poly\brt_grail_knights_lowlod	1.0000	1.0000	0.0500	hu1\imposter\humanoid_imposter
+wh_main_brt_inf_knights_temple_0		wh_main_brt_inf_knights_temple_0	hu1\brt\brt_grail_knights\low_poly\brt_grail_knights_lowlod	1.0000	1.0000	0.0500	hu1\imposter\humanoid_imposter
+wh_main_brt_inf_poulain_knights_0		wh_main_brt_inf_poulain_knights_0		1.0000	1.0000	0.0500	

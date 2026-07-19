@@ -1,0 +1,7 @@
+<VARIANT_MESH>
+	<SLOT name="head" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_lazarite\head\brt_knights_lazarite_helmet_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_lazarite\head\brt_knights_lazarite_helmet_02.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_lazarite\head\brt_knights_lazarite_helmet_03.wsmodel" />
+	</SLOT>
+</VARIANT_MESH>

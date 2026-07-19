@@ -1,0 +1,3 @@
+effect	icon	priority	icon_negative	category	is_positive_value_good
+#effects_tables;0;db/effects_tables/imported_extra_rors_01
+mrd_brt_ror_effect_abilities_enable_banner_of_shielding	general_ability.png	300	general_ability.png	battle	true

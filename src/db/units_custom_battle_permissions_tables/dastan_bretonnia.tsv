@@ -1,4 +1,4 @@
 faction	general_unit	unit	siege_unit_attacker	siege_unit_defender	general_portrait	general_uniform	set_piece_character	campaign_exclusive	armory_item_set	supports_upgrades
 #units_custom_battle_permissions_tables;11;db/units_custom_battle_permissions_tables/dastan_bretonnia										
 wh_main_brt_bretonnia	false	dastan_brt_cav_crownseekers_ror_0	true	true				false		true
-
+wh_main_brt_bretonnia	false	dastan_brt_cav_chevaliers_damoiselle_ror_0	true	true				false		true

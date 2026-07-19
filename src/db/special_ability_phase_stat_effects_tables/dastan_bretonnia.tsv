@@ -4,4 +4,6 @@ dastan_brt_unit_passive_the_quest_unbroken	stat_morale	8.0000	add
 dastan_brt_unit_passive_the_quest_unbroken	stat_melee_defence	8.0000	add
 dastan_brt_unit_passive_the_quest_unbroken	stat_melee_damage_base	1.1000	mult
 dastan_brt_unit_passive_the_quest_unbroken	stat_melee_damage_ap	1.1000	mult
-
+dastan_brt_unit_passive_for_the_damoiselle	stat_melee_attack	5.0000	add
+dastan_brt_unit_passive_for_the_damoiselle	stat_melee_defence	-5.0000	add
+dastan_brt_unit_passive_for_the_damoiselle	stat_charge_bonus	7.0000	add

@@ -1,0 +1,21 @@
+key	text	tooltip
+#Loc;1;text/db/imported_zayli_units.loc
+land_units_onscreen_name_zayli_knights_of_the_realm_swords	Knights of the Realm (Swords)	true
+unit_description_short_texts_text_zayli_knights_of_the_realm_swords	The lance is the symbol of the Knight's station, but the Knight may set it aside for the good of the nation, to fight in close quarters.	true
+unit_set_to_mp_unit_caps_localised_name_zayli_knights_of_the_realm_swords_mp_battles_cap	Knights of the Realm (Swords)	true
+building_culture_variants_name_zayli_foot_knight_recruitment_1	Foot Knight Armory	false
+building_short_description_texts_short_description_zayli_foot_knight_recruitment_1	The weapons and armour of the Bretonnian Elite are stored here for times of war.	false
+building_chains_chain_tooltip_zayli_foot_knight_recruitment	Foot Knight Armory	false
+effects_description_zayli_foot_knight_armoury_boon_dummy	Iron Production from Foot Knight Armories enabled	false
+unit_description_short_texts_text_zayli_mounted_squires	Mistaken for knights at a glance, these mounted Peasants are fierce crusaders in their own right!	true
+land_units_concealed_name_zayli_mounted_squires		true
+land_units_onscreen_name_zayli_mounted_squires	Mounted Squires	true
+unit_abilities_onscreen_name_zayli_brt_unit_ability_glorious_end	Glorious End	true
+unit_abilities_tooltip_text_zayli_brt_unit_ability_glorious_end	"This will be our last chance to become Knights! Survive this and the Lords will surely notice!"	true
+land_units_concealed_name_zayli_foot_knight		true
+land_units_onscreen_name_zayli_foot_knight	Foot Knights of the Realm	true
+unit_description_short_texts_text_zayli_foot_knight	Dismounted before each battle is joined, these knights make for excellent shock troops.	true
+land_units_concealed_name_zayli_paladins		true
+land_units_onscreen_name_zayli_paladins	Foot Grail Knights	true
+unit_description_historical_texts_text_zayli_paladin_long_text	The greatest knights of Bretonnia who have supped from the Grail are rarely seen fighting dismounted, for they are the worlds greatest cavalry, stampeding across sunlit fields with prayers to the lady on their lips. However, Grail Knights are the most virtuous and empathic of Bretonnia's champions and a large number of them take the Virtue of Empathy – becoming champions of the people. They march with the men and protect them when war comes to Bretonnian lands, and when the wars cease they give charity to the poor and cleanse the forests of vile creatures of chaos and destruction. Some choose to fight with unorthodox weapons, such as heavy warhammers.	true
+unit_description_short_texts_text_zayli_paladins	Devoted to the Virtue of Empathy, these Paladins inspire the Commonfolk in battle!	true

@@ -1,0 +1,257 @@
+﻿<VARIANT_MESH>
+<SLOT name="outremer skins" >
+
+
+<VARIANT_MESH>  1a==
+
+	<SLOT name="head" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\head\brt_knights_outremer_helmet_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\head\brt_knights_outremer_helmet_02.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\head\brt_knights_outremer_helmet_03.wsmodel" />
+	</SLOT>
+	<SLOT name="body" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\torso\brt_knights_outremer_body_01.wsmodel" >
+			<META_DATA>audio_entity_type:wh_human_male_bret_french</META_DATA>			<META_DATA>audio_armour_type:plate</META_DATA></VARIANT_MESH>
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\torso\brt_knights_outremer_body_02.wsmodel" >
+			<META_DATA>audio_entity_type:wh_human_male_bret_french</META_DATA>			<META_DATA>audio_armour_type:plate</META_DATA></VARIANT_MESH>
+	</SLOT>
+	<SLOT name="cape" probability ="0.5"  >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_grail_knights\cape\brt_grail_knights_cape_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_grail_knights\cape\brt_grail_knights_cape_02.wsmodel" />
+	</SLOT>
+	<SLOT name="legs" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\legs\brt_knights_outremer_legs_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\legs\brt_knights_outremer_legs_02.wsmodel" />
+	</SLOT>
+
+</VARIANT_MESH>
+
+<VARIANT_MESH>  	1b==
+
+	<SLOT name="face" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_face_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_face_02.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_face_03.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_face_04.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_face_05.wsmodel" />
+	</SLOT>
+	<SLOT name="helmet" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_helmet_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_helmet_02.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_helmet_03.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_helmet_04.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_helmet_05.wsmodel" />
+	</SLOT>
+	<SLOT name="coif" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_coif_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_coif_02.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_coif_03.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_coif_04.wsmodel" />
+	</SLOT>
+	<SLOT name="body" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\torso\brt_knights_outremer_body_01.wsmodel" >
+			<META_DATA>audio_entity_type:wh_human_male_bret_french</META_DATA>			<META_DATA>audio_armour_type:plate</META_DATA></VARIANT_MESH>
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\torso\brt_knights_outremer_body_02.wsmodel" >
+			<META_DATA>audio_entity_type:wh_human_male_bret_french</META_DATA>			<META_DATA>audio_armour_type:plate</META_DATA></VARIANT_MESH>
+	</SLOT>
+	<SLOT name="cape" probability ="0.5"  >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_grail_knights\cape\brt_grail_knights_cape_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_grail_knights\cape\brt_grail_knights_cape_02.wsmodel" />
+	</SLOT>
+	<SLOT name="accessories1" probability ="0.5" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_head_acc_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_head_acc_02.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_head_acc_03.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_head_acc_04.wsmodel" />
+	</SLOT>
+	<SLOT name="accessories2" probability ="0.5" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_mask_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_mask_02.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_mask_03.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_mask_04.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_mask_05.wsmodel" />
+	</SLOT>
+	<SLOT name="legs" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\legs\brt_knights_outremer_legs_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\legs\brt_knights_outremer_legs_02.wsmodel" />
+	</SLOT>
+
+</VARIANT_MESH>
+
+<VARIANT_MESH>  	1c==
+
+	<SLOT name="face" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_face_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_face_02.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_face_03.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_face_04.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_face_05.wsmodel" />
+	</SLOT>
+	<SLOT name="helmet" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\head\brt_knights_outremer_helmet_04.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\head\brt_knights_outremer_helmet_05.wsmodel" />
+	</SLOT>
+	<SLOT name="coif" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_coif_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_coif_02.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_coif_03.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_coif_04.wsmodel" />
+	</SLOT>
+	<SLOT name="body" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\torso\brt_knights_outremer_body_01.wsmodel" >
+			<META_DATA>audio_entity_type:wh_human_male_bret_french</META_DATA>			<META_DATA>audio_armour_type:plate</META_DATA></VARIANT_MESH>
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\torso\brt_knights_outremer_body_02.wsmodel" >
+			<META_DATA>audio_entity_type:wh_human_male_bret_french</META_DATA>			<META_DATA>audio_armour_type:plate</META_DATA></VARIANT_MESH>
+	</SLOT>
+	<SLOT name="cape" probability ="0.5"  >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_grail_knights\cape\brt_grail_knights_cape_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_grail_knights\cape\brt_grail_knights_cape_02.wsmodel" />
+	</SLOT>
+	<SLOT name="accessories1" probability ="0.5" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_head_acc_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_head_acc_02.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_head_acc_03.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_head_acc_04.wsmodel" />
+	</SLOT>
+	<SLOT name="accessories2" probability ="0.5" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\head\brt_knights_outremer_mask_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\head\brt_knights_outremer_mask_02.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\head\brt_knights_outremer_mask_03.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_mask_04.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_mask_05.wsmodel" />
+	</SLOT>
+	<SLOT name="legs" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\legs\brt_knights_outremer_legs_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\legs\brt_knights_outremer_legs_02.wsmodel" />
+	</SLOT>
+
+</VARIANT_MESH>
+
+<VARIANT_MESH>  2a==
+
+	<SLOT name="head" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\head\brt_knights_outremer_helmet_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\head\brt_knights_outremer_helmet_02.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\head\brt_knights_outremer_helmet_03.wsmodel" />
+	</SLOT>
+	<SLOT name="body" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\torso\brt_knights_outremer_body_03.wsmodel" >
+			<META_DATA>audio_entity_type:wh_human_male_bret_french</META_DATA>			<META_DATA>audio_armour_type:plate</META_DATA></VARIANT_MESH>
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\torso\brt_knights_outremer_body_04.wsmodel" >
+			<META_DATA>audio_entity_type:wh_human_male_bret_french</META_DATA>			<META_DATA>audio_armour_type:plate</META_DATA></VARIANT_MESH>
+	</SLOT>
+	<SLOT name="cape" probability ="0.5"  >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_grail_knights\cape\brt_grail_knights_cape_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_grail_knights\cape\brt_grail_knights_cape_02.wsmodel" />
+	</SLOT>
+	<SLOT name="legs" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\legs\brt_knights_outremer_legs_03.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\legs\brt_knights_outremer_legs_04.wsmodel" />
+	</SLOT>
+
+</VARIANT_MESH>
+
+<VARIANT_MESH>  	2b==
+
+	<SLOT name="face" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_face_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_face_02.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_face_03.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_face_04.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_face_05.wsmodel" />
+	</SLOT>
+	<SLOT name="helmet" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_helmet_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_helmet_02.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_helmet_03.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_helmet_04.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_helmet_05.wsmodel" />
+	</SLOT>
+	<SLOT name="coif" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_coif_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_coif_02.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_coif_03.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_coif_04.wsmodel" />
+	</SLOT>
+	<SLOT name="body" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\torso\brt_knights_outremer_body_03.wsmodel" >
+			<META_DATA>audio_entity_type:wh_human_male_bret_french</META_DATA>			<META_DATA>audio_armour_type:plate</META_DATA></VARIANT_MESH>
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\torso\brt_knights_outremer_body_04.wsmodel" >
+			<META_DATA>audio_entity_type:wh_human_male_bret_french</META_DATA>			<META_DATA>audio_armour_type:plate</META_DATA></VARIANT_MESH>
+	</SLOT>
+	<SLOT name="cape" probability ="0.5"  >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_grail_knights\cape\brt_grail_knights_cape_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_grail_knights\cape\brt_grail_knights_cape_02.wsmodel" />
+	</SLOT>
+	<SLOT name="accessories1" probability ="0.5" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_head_acc_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_head_acc_02.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_head_acc_03.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_head_acc_04.wsmodel" />
+	</SLOT>
+	<SLOT name="accessories2" probability ="0.5" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_mask_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_mask_02.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_mask_03.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_mask_04.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_mask_05.wsmodel" />
+	</SLOT>
+	<SLOT name="legs" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\legs\brt_knights_outremer_legs_03.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\legs\brt_knights_outremer_legs_04.wsmodel" />
+	</SLOT>
+
+</VARIANT_MESH>
+
+<VARIANT_MESH>  	2c==
+
+	<SLOT name="face" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_face_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_face_02.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_face_03.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_face_04.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_face_05.wsmodel" />
+	</SLOT>
+	<SLOT name="helmet" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\head\brt_knights_outremer_helmet_04.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\head\brt_knights_outremer_helmet_05.wsmodel" />
+	</SLOT>
+	<SLOT name="coif" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_coif_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_coif_02.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_coif_03.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_coif_04.wsmodel" />
+	</SLOT>
+	<SLOT name="body" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\torso\brt_knights_outremer_body_03.wsmodel" >
+			<META_DATA>audio_entity_type:wh_human_male_bret_french</META_DATA>			<META_DATA>audio_armour_type:plate</META_DATA></VARIANT_MESH>
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\torso\brt_knights_outremer_body_04.wsmodel" >
+			<META_DATA>audio_entity_type:wh_human_male_bret_french</META_DATA>			<META_DATA>audio_armour_type:plate</META_DATA></VARIANT_MESH>
+	</SLOT>
+	<SLOT name="cape" probability ="0.5"  >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_grail_knights\cape\brt_grail_knights_cape_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_grail_knights\cape\brt_grail_knights_cape_02.wsmodel" />
+	</SLOT>
+	<SLOT name="accessories1" probability ="0.5" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_head_acc_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_head_acc_02.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_head_acc_03.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_head_acc_04.wsmodel" />
+	</SLOT>
+	<SLOT name="accessories2" probability ="0.5" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\head\brt_knights_outremer_mask_01.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\head\brt_knights_outremer_mask_02.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\head\brt_knights_outremer_mask_03.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_mask_04.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_poulain_knights\head\brt_poulain_knights_mask_05.wsmodel" />
+	</SLOT>
+	<SLOT name="legs" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\legs\brt_knights_outremer_legs_03.wsmodel" />
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_outremer\legs\brt_knights_outremer_legs_04.wsmodel" />
+	</SLOT>
+
+</VARIANT_MESH>
+
+</SLOT>
+
+</VARIANT_MESH>

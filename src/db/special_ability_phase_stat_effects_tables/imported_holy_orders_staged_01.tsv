@@ -1,0 +1,11 @@
+﻿phase	stat	value	how
+#special_ability_phase_stat_effects_tables;3;db/special_ability_phase_stat_effects_tables/imported_holy_orders_staged_01
+wh_main_unit_passive_deliverance	stat_bonus_vs_large	10.0000	add
+wh_main_unit_passive_deliverance	stat_melee_defence	10.0000	add
+wh_main_unit_passive_glory_and_honor	stat_bonus_vs_infantry	5.0000	add
+wh_main_unit_passive_glory_and_honor	stat_melee_attack	6.0000	add
+wh_main_unit_passive_glory_and_honor	stat_melee_damage_ap	1.0800	mult
+wh_main_unit_passive_glory_and_honor	stat_melee_damage_base	1.0800	mult
+wh_main_unit_passive_outremer_guardians	stat_melee_attack	5.0000	add
+wh_main_unit_passive_outremer_guardians	stat_morale	5.0000	add
+wh_main_unit_passive_stalwart_defenders	stat_morale	5.0000	add

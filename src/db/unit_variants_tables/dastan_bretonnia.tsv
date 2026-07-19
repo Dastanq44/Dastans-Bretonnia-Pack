@@ -1,3 +1,4 @@
 faction	unit	name	variant	unit_card
 #unit_variants_tables;5;db/unit_variants_tables/dastan_bretonnia				
 	dastan_brt_cav_crownseekers_ror_0	dastan_brt_cav_crownseekers_ror_0	wh_pro04_brt_questing_knights_ror	dastan_brt_crownseekers
+	dastan_brt_cav_chevaliers_damoiselle_ror_0	dastan_brt_cav_chevaliers_damoiselle_ror_0	wh_pro04_brt_knights_errant_ror	dastan_brt_chevaliers_damoiselle

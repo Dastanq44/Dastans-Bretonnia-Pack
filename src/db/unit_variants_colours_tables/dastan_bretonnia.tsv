@@ -2,4 +2,5 @@ key	faction	soldier_type	unit_variant	subculture	primary_colour_hex	secondary_co
 #unit_variants_colours_tables;3;db/unit_variants_colours_tables/dastan_bretonnia							
 344400001		soldier	dastan_brt_cav_crownseekers_ror_0		5A189A	101014	2B0B3F
 344400002		soldier	dastan_brt_cav_crownseekers_ror_0		101014	5A189A	2B0B3F
-
+344400003		soldier	dastan_brt_cav_chevaliers_damoiselle_ror_0		3264A0	FFFFFF	A51D2D
+344400004		soldier	dastan_brt_cav_chevaliers_damoiselle_ror_0		FFFFFF	3264A0	A51D2D

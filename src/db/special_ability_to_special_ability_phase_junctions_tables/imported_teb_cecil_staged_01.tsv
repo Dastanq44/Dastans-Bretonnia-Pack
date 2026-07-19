@@ -1,0 +1,11 @@
+﻿order	special_ability	target_self	target_friends	target_enemies	phase
+#special_ability_to_special_ability_phase_junctions_tables;2;db/special_ability_to_special_ability_phase_junctions_tables/imported_teb_cecil_staged_01
+1	teb_birdmen	true	false	false	teb_birdmen
+1	teb_bwatch	true	false	false	teb_bwatch
+1	teb_duellist_hero_disarm	false	false	true	teb_duellist_hero_disarm
+1	teb_duellist_hero_duel	false	false	true	teb_duellist_hero_duel
+1	teb_duellist_hero_epicwin	true	false	false	teb_duellist_hero_epicwin
+1	teb_feint_riposte	true	false	false	teb_feint_riposte
+1	teb_montante_passive	true	false	false	teb_montante_passive
+1	teb_roc_gunn_lasso	false	false	true	teb_roc_gunn_lasso
+1	teb_venators	true	false	false	teb_venators

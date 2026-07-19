@@ -1,0 +1,12 @@
+<VARIANT_MESH>
+	<SLOT name="shield" >
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_temple\props\brt_knights_inf_temple_shield_05.wsmodel"  >
+			<META_DATA>audio_shield_type:metal</META_DATA></VARIANT_MESH>
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_temple\props\brt_knights_inf_temple_shield_06.wsmodel"  >
+			<META_DATA>audio_shield_type:metal</META_DATA></VARIANT_MESH>
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_temple\props\brt_knights_inf_temple_shield_07.wsmodel"  >
+			<META_DATA>audio_shield_type:metal</META_DATA></VARIANT_MESH>
+		<VARIANT_MESH model="VariantMeshes\wh_variantmodels\hu1\brt\brt_knights_temple\props\brt_knights_inf_temple_shield_08.wsmodel"  >
+			<META_DATA>audio_shield_type:metal</META_DATA></VARIANT_MESH>
+	</SLOT>
+</VARIANT_MESH>
